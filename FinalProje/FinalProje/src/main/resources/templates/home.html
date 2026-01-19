@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Connexion Admin</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS (si nécessaire) -->
+  <link rel="stylesheet" href="site_principal/assets/css/custom.css">
+  <link rel="icon" type="image/x-icon" href="site_principal/assets/img/favicon.ico">
+</head>
+
+<body class="bg-light">
+  <div class="container d-flex justify-content-center align-items-center min-vh-100">
+    <div class="card shadow-lg p-4" style="max-width: 400px; width: 100%;">
+      <div class="card-header bg-primary text-white text-center">
+        <h4 class="mb-0">Connexion Admin</h4>
+      </div>
+      <div class="card-body">
+        <form method="POST" action="/admin/login" class="needs-validation" novalidate>
+          <div class="mb-3">
+            <label for="email" class="form-label">Adresse Mail</label>
+            <input type="email" id="email" class="form-control" name="email" required>
+            <div class="invalid-feedback">
+              Veuillez entrer votre adresse e-mail.
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">Mot de Passe</label>
+            <input type="password" id="password" class="form-control" name="password" required>
+            <div class="invalid-feedback">
+              Veuillez entrer votre mot de passe.
+            </div>
+          </div>
+          <div class="form-check mb-3">
+            <input type="checkbox" id="remember-me" class="form-check-input" name="remember">
+            <label for="remember-me" class="form-check-label">Se Souvenir de Moi</label>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Se Connecter</button>
+        </form>
+       
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS + Popper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Validation JS -->
+  <script>
+    // JavaScript pour activer les validations Bootstrap
+    (function () {
+      'use strict';
+      const forms = document.querySelectorAll('.needs-validation');
+      Array.from(forms).forEach(form => {
+        form.addEventListener('submit', event => {
+          if (!form.checkValidity()) {
+            event.preventDefault();
+            event.stopPropagation();
+          }
+          form.classList.add('was-validated');
+        }, false);
+      });
+    })();
+  </script>
+</body>
+
+</html>

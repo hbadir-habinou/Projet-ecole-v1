@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Liste des Produits</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    /* Navbar styling */
+    .navbar {
+      background: linear-gradient(90deg, #007bff, #4a90e2);
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar-brand {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #fff !important;
+    }
+
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      transition: color 0.3s ease;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #cce7ff !important;
+    }
+
+    /* Button animations */
+    .btn-primary {
+      transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: #0056b3;
+      transform: scale(1.05);
+    }
+
+    /* Table styling */
+    .table-hover tbody tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    .table th, .table td {
+      text-align: center;
+    }
+
+    .table-container {
+      margin-top: 30px;
+      padding: 20px;
+      background-color: #f9f9f9;
+      border-radius: 8px;
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><i class="bi bi-box"></i> Gestion Produits</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="/stock"><i class="bi bi-plus-circle"></i> Ajouter</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/listeFR"><i class="bi bi-list"></i> Liste</a>
+          </li>
+            <li class="nav-item">
+            <a class="nav-link" href="/admin/commandes"><i class="bi bi-list"></i> Commandes</a>
+          </li>
+          
+          <li class="nav-item">
+            <a class="nav-link" href="/admin"><i class="bi bi-box-arrow-right"></i> Déconnexion</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Table Section -->
+  <div class="table-container">
+    <h3 class="text-center mb-4"><i class="bi bi-card-list"></i> Liste des Produits</h3>
+    <table class="table table-striped table-hover">
+      <thead>
+        <tr>
+          <th scope="col"><i class="bi bi-hash"></i> ID</th>
+          <th scope="col"><i class="bi bi-tag"></i> Nom</th>
+          <th scope="col"><i class="bi bi-cash"></i> Prix Unitaire</th>
+          <th scope="col"><i class="bi bi-text-left"></i> Description</th>
+          <th scope="col"><i class="bi bi-image"></i> Image</th>
+          <th scope="col"><i class="bi bi-tools"></i> Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr th:each="produit:${produits}">
+          <td th:text="${produit.id}"></td>
+          <td th:text="${produit.nom}"></td>
+          <td th:text="${produit.prix}"></td>
+          <td th:text="${produit.description}"></td>
+          <td>
+            <img th:src="@{'/images/' + ${produit.imagePath}}" alt="Image Produit" width="50" height="50">
+          </td>
+          <td>
+            <!-- Bouton Modifier -->
+            <a th:href="@{'/modifier-produit/' + ${produit.id}}" class="btn btn-primary btn-sm">
+              <i class="bi bi-pencil-square"></i> Modifier
+            </a>
+            <!-- Bouton Supprimer -->
+            <a th:href="@{'/supprimer-produit/' + ${produit.id}}" class="btn btn-danger btn-sm" onclick="return confirm('Êtes-vous sûr de vouloir supprimer ce produit ?')">
+              <i class="bi bi-trash"></i> Supprimer
+            </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Bootstrap JS + Popper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

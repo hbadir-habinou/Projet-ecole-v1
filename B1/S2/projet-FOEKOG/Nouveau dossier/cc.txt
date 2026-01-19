@@ -1,0 +1,53 @@
+Private Sub Label1_Click()
+
+End Sub
+
+Private Sub ListView1_BeforeLabelEdit(Cancel As Integer)
+
+End Sub
+
+Private Sub UserForm_Click()
+
+End Sub
+
+Private Sub UserForm_Initialize()
+With Me.ListView1
+  .ColumnHeaders.Add , , "Nom", 80
+  .ColumnHeaders.Add , , "Prenom", 80
+  .ColumnHeaders.Add , , "Email", 80
+  .ColumnHeaders.Add , , "Nom_Parent", 80
+  .ColumnHeaders.Add , , "Email_Parent", 80
+  .ColumnHeaders.Add , , "Niveau", 80
+
+  Dim i As Long
+  'For i = 1 To Feuil1.Range("A100").End(xlUp).Row
+  '.ListItems.Add , , Feuil1.Cells(i + 1, "A")
+  'Next i
+  Dim ws As Worksheet
+  Set ws = ThisWorkbook.Worksheets("Feuil1")
+  Dim Lastrow As Long
+  Dim j As Long
+  Dim Listitem As Listitem
+
+      Lastrow = ws.Cells(ws.Rows.Count, 1).End(xlUp).Row
+      For i = 2 To Lastrow
+          If Not IsEmpty(ws.Cells(i, 2).Value) Then
+              Set Listitems = Me.ListView1.Listitems.Add(, , ws.Cells(i, 2).Value)
+              Listitems.SubItems(1) = ws.Cells(i, 2).Value
+              Listitems.SubItems(2) = ws.Cells(i, 3).Value
+              Listitems.SubItems(3) = ws.Cells(i, 4).Value
+              Listitems.SubItems(4) = ws.Cells(i, 5).Value
+              Listitems.SubItems(5) = ws.Cells(i, 6).Value
+             
+             
+              
+          End If
+      Next i
+
+
+
+End With
+
+
+
+End Sub

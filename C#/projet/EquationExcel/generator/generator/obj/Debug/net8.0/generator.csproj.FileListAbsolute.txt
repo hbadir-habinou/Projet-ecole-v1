@@ -1,0 +1,14 @@
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\bin\Debug\net8.0\generator.exe
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\bin\Debug\net8.0\generator.deps.json
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\bin\Debug\net8.0\generator.runtimeconfig.json
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\bin\Debug\net8.0\generator.dll
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\bin\Debug\net8.0\generator.pdb
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\obj\Debug\net8.0\generator.GeneratedMSBuildEditorConfig.editorconfig
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\obj\Debug\net8.0\generator.AssemblyInfoInputs.cache
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\obj\Debug\net8.0\generator.AssemblyInfo.cs
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\obj\Debug\net8.0\generator.csproj.CoreCompileInputs.cache
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\obj\Debug\net8.0\generator.dll
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\obj\Debug\net8.0\refint\generator.dll
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\obj\Debug\net8.0\generator.pdb
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\obj\Debug\net8.0\generator.genruntimeconfig.cache
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\generator\generator\obj\Debug\net8.0\ref\generator.dll

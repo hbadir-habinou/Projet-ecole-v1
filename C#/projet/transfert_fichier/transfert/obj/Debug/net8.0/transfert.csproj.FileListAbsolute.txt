@@ -1,0 +1,14 @@
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\bin\Debug\net8.0\transfert.exe
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\bin\Debug\net8.0\transfert.deps.json
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\bin\Debug\net8.0\transfert.runtimeconfig.json
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\bin\Debug\net8.0\transfert.dll
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\bin\Debug\net8.0\transfert.pdb
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\obj\Debug\net8.0\transfert.GeneratedMSBuildEditorConfig.editorconfig
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\obj\Debug\net8.0\transfert.AssemblyInfoInputs.cache
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\obj\Debug\net8.0\transfert.AssemblyInfo.cs
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\obj\Debug\net8.0\transfert.csproj.CoreCompileInputs.cache
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\obj\Debug\net8.0\transfert.dll
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\obj\Debug\net8.0\refint\transfert.dll
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\obj\Debug\net8.0\transfert.pdb
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\obj\Debug\net8.0\transfert.genruntimeconfig.cache
+B:\keyce\B2A\programmation C #\transfert_fichier\transfert\obj\Debug\net8.0\ref\transfert.dll

@@ -1,0 +1,14 @@
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\bin\Debug\net8.0\equation.exe
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\bin\Debug\net8.0\equation.deps.json
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\bin\Debug\net8.0\equation.runtimeconfig.json
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\bin\Debug\net8.0\equation.dll
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\bin\Debug\net8.0\equation.pdb
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\obj\Debug\net8.0\equation.GeneratedMSBuildEditorConfig.editorconfig
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\obj\Debug\net8.0\equation.AssemblyInfoInputs.cache
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\obj\Debug\net8.0\equation.AssemblyInfo.cs
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\obj\Debug\net8.0\equation.csproj.CoreCompileInputs.cache
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\obj\Debug\net8.0\equation.dll
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\obj\Debug\net8.0\refint\equation.dll
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\obj\Debug\net8.0\equation.pdb
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\obj\Debug\net8.0\equation.genruntimeconfig.cache
+E:\KEYCE\BACHELOR2\C#\projet\EquationExcel\equation\obj\Debug\net8.0\ref\equation.dll

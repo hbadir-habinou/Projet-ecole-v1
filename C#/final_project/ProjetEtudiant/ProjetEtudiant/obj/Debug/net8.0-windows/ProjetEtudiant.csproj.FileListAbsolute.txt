@@ -1,0 +1,5 @@
+E:\KEYCE\BACHELOR2\C#\final_project\ProjetEtudiant\ProjetEtudiant\obj\Debug\net8.0-windows\ProjetEtudiant.csproj.AssemblyReference.cache
+E:\KEYCE\BACHELOR2\C#\final_project\ProjetEtudiant\ProjetEtudiant\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\ProjetEtudiant\ProjetEtudiant\obj\Debug\net8.0-windows\App.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\ProjetEtudiant\ProjetEtudiant\obj\Debug\net8.0-windows\ProjetEtudiant_MarkupCompile.cache
+E:\KEYCE\BACHELOR2\C#\final_project\ProjetEtudiant\ProjetEtudiant\obj\Debug\net8.0-windows\ProjetEtudiant_MarkupCompile.lref

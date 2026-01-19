@@ -1,0 +1,26 @@
+                   REPARTITION DU TRAVAIL ENTRE LES MEMBRES DU GROUPE:
+Abdouramane Issa : responsable de la conception de l'interface Abdouramane Issa : responsable de la conception de l'interface utilisateur, ainsi que de la récupération des informations des élèves. Il est donc responsable des étapes qui concernent l'interaction avec l'utilisateur et le traitement des données.
+Mike :responsable de la déclaration du tableau dynamique, de la vérification de l'existence de la classe et de l'écriture des données dans le fichier. Il est donc responsable des étapes qui concernent le stockage des données.
+Ldardao Rigobert :est responsable des tests unitaires et d'intégration. Il est donc responsable de la vérification de la qualité du code.
+Mahamat Ibrahim: est responsable des tests d'acceptation et de la maintenance du code. Il est donc responsable de la validation du code par les utilisateurs et de la correction des bugs.
+Jordan :est responsable de la collecte de données et de la recherche des solutions concernant la Partie BONUS
+                     NOTATION DES PARTICIPANTS:
+-Abdouramane Issa:
+                 °Maitrise des savoirs=13/20
+                 °Participation dans le groupe=15/20
+-Mike Djiedji:
+                 °Maitrise des savoirs=12/20
+                 °Participation dans le groupe=15/20
+-Ldardao Rigobert:
+                 °Maitrise des savoirs=12.5/20
+                 °Participation dans le groupe=15/20
+-Mahamat Ibrahim:
+                 °Maitrise des savoirs=08/20
+                 °Participation dans le groupe=07/20
+_Jordan:
+                 °Maitrise des savoirs=09/20
+                 °Participation dans le groupe=13/20
+EXPLICATION: °La notation concernant la  maitrise des savoirs se rapporte à l'impact qu'a eu le participant dans la conception du programme énoncé par l'exercice.
+             °La notation concernant la participation dans le groupe  est principalement fondé sur l'esprit de travail en équipe,la participation aux reunions, le comportement envers les autres membres du groupe...
+
+

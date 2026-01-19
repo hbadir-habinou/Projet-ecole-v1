@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GraphicsStudent\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19BDAE0F-9FEA-4DFC-BBE7-1396824E7643}|GraphicsStudent\\GraphicsStudent.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\graphicsstudent\\graphicsstudent\\data\\creationverification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19BDAE0F-9FEA-4DFC-BBE7-1396824E7643}|GraphicsStudent\\GraphicsStudent.csproj|solutionrelative:graphicsstudent\\data\\creationverification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreationVerification.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GraphicsStudent\\GraphicsStudent\\Data\\CreationVerification.cs",
+              "RelativeDocumentMoniker": "GraphicsStudent\\Data\\CreationVerification.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GraphicsStudent\\GraphicsStudent\\Data\\CreationVerification.cs",
+              "RelativeToolTip": "GraphicsStudent\\Data\\CreationVerification.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAswEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-17T16:14:59.149Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

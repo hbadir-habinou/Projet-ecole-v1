@@ -1,0 +1,5 @@
+package com.produit.entity;
+
+public class Produit {
+
+}

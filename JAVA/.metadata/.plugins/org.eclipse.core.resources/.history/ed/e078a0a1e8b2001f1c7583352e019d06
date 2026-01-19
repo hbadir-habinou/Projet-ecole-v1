@@ -1,0 +1,33 @@
+package com.Management.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.*;
+
+@Controller
+
+public class testController {
+	@GetMapping("/")
+	public String index() {
+		return "client/landing";
+	}
+	@GetMapping("/admin")
+	public String home() {
+		return "admin/home";
+	}
+	@GetMapping("/test")
+	public String testredirectio() {
+		return "client/produits_affichage";
+	}
+	  @GetMapping("/client/index")
+	    public String redirectToClientIndex() {
+	        return "client/login"; // Correspond au fichier HTML situé dans `templates/client/index.html`
+	    }
+	  @GetMapping("/client/inscription")
+	    public String redirectToClientRegister() {
+	        return "client/inscription"; // Correspond au fichier HTML situé dans `templates/client/index.html`
+	    }
+	  @GetMapping("/client/liste")
+	    public String redirectToClientListe() {
+	        return "redirect:/commandes"; // Correspond au fichier HTML situé dans `templates/client/index.html`
+	    }
+}

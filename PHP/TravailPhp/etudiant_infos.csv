@@ -1,0 +1,3 @@
+"id";"matricule";"nom";"prenom";"image_path";"classe";"email";"email_parent";"date_naissance"
+1;"24B1001";"Kiyotaka";"Ayanokoji";"ayanokoji.jpg";"B1";"Ayanokoji@gmail.com";"AyanokojiSenior@gmail.com";"2007-12-10"
+2;"24B1002";"Suzune";"Horikita";"suzune.jpg";"B1";"horikita@gmail.com";"horikita44@gmail.com";"2007-12-03"

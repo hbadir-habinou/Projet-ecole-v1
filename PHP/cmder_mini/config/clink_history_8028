@@ -1,0 +1,14 @@
+cd cd ...
+cd ....
+cd ..
+|d..
+|d..
+cd..
+|d D:TravailPhp\
+cd D:TravailPhp\
+cd D
+D:\
+cd D:\
+cd TravailPhp\
+|hp -S localhost:1234
+php -S localhost:1234

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PalGCopy", "PalGCopy\PalGCopy.csproj", "{9FA436DA-2B87-4E80-8D33-3B78F455B3DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9FA436DA-2B87-4E80-8D33-3B78F455B3DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FA436DA-2B87-4E80-8D33-3B78F455B3DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FA436DA-2B87-4E80-8D33-3B78F455B3DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FA436DA-2B87-4E80-8D33-3B78F455B3DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EC638FA9-FDE6-4691-A47D-77CD9D877582}
+	EndGlobalSection
+EndGlobal

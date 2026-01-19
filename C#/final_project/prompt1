@@ -1,0 +1,130 @@
+J aurais besoin de ton aide, on a fait un projet en VBA l année dernière mais cette année on a demandé de faire cela en c#
+Ecole Supérieur Française Keyce Informatique & Intelligence Artificielle
+Consigne TP Final B1 Développement
+VBA Excel : Application de gestion des 
+inscriptions
+Table	of	Contents
+OBJECTIF DU PROJET................................................................................................................................................. 2
+DESCRIPTION DE L'APPLICATION............................................................................................................................... 2
+MENU ÉTUDIANT ................................................................................................................................................................2
+Lister ..........................................................................................................................................................................2
+Nouveau.....................................................................................................................................................................2
+MENU VERSEMENT .............................................................................................................................................................2
+Lister ..........................................................................................................................................................................2
+Nouveau.....................................................................................................................................................................2
+ÉTAPES DE REALISATION........................................................................................................................................... 2
+PREPARATION DE L'ENVIRONNEMENT DE DEVELOPPEMENT : .......................................................................................................2
+DEVELOPPEMENT DES USERFORMS ........................................................................................................................................3
+LOGIQUE DE TRAITEMENT DES DONNEES .................................................................................................................................3
+INTEGRATION EMAIL ............................................................................................................................................................3
+TESTS ET VALIDATION ..........................................................................................................................................................3
+DETAILS DES CHAMPS POUR LA GESTION DES ÉTUDIANTS ........................................................................................ 3
+CHAMPS DE L'ÉTUDIANT.......................................................................................................................................................3
+PROCESSUS DE CREATION D'UN ÉTUDIANT ...............................................................................................................................3
+GESTION DES VERSEMENTS....................................................................................................................................... 4
+CHAMPS DE VERSEMENT ......................................................................................................................................................4
+PROCESSUS DE CREATION D'UN VERSEMENT.............................................................................................................................4
+BONUS (OPTIONNEL PRESQUE)................................................................................................................................. 4
+CONSEILS ET RECOMMANDATIONS........................................................................................................................... 
+Ecole Supérieur Française Keyce Informatique & Intelligence Artificielle
+Objectif du Projet
+Ce projet vise à développer une application simple de gestion des inscriptions pour une école en 
+utilisant VBA Excel et les UserForms. L'application permettra la gestion des étudiants et des 
+versements associés, avec une interface utilisateur intuitive composée de menus déroulants et de 
+formulaires pour l'ajout et la consultation des informations.
+Description de l'Application
+L'application se compose de deux menus principaux : "Étudiant" et "Versement", chacun avec des 
+sous-menus "Nouveau" et "Lister".
+Menu	Étudiant
+Lister	
+Affiche par défaut la liste des étudiants avec des fonctionnalités pour filtrer et rechercher par 
+critères spécifiques (nom, prénom, matricule, etc.). Un ListView sera utilisé pour afficher les 
+étudiants.
+Nouveau
+Ouvre un formulaire permettant de saisir les informations d'un nouvel étudiant (nom, prénom, 
+email, niveau, nom du parent, email du parent). Les champs tels que le statut, le matricule et le reste 
+de la pension sont générés automatiquement et ne sont pas modifiables.
+Menu	Versement
+Lister
+Montre les versements effectués avec un diagramme en bande des montants reçus par jour.
+Nouveau
+Permet d'enregistrer un nouveau versement, réduisant automatiquement le champ reste_pension de 
+l'étudiant concerné. Un reçu PDF est généré et envoyé par e-mail au parent avec l'étudiant en copie.
+Étapes de Réalisation 
+Préparation	de	l'Environnement	de	Développement	:
+Configurer Excel pour le développement VBA.
+S'assurer que toutes les références nécessaires, comme "Microsoft ActiveX Data Objects" pour la 
+base de données et "Microsoft Windows Common Controls" pour les contrôles d'interface 
+utilisateur, sont correctement configurées
+Ecole Supérieur Française Keyce Informatique & Intelligence Artificielle
+Développement	des	UserForms
+Créer des UserForms pour la saisie des données des étudiants et des versements.
+Implémenter les menus déroulants et configurer les actions des boutons.
+Logique	de	Traitement	des	Données
+Écrire le code VBA pour la manipulation des données : ajout, recherche, et filtrage des étudiants et 
+des versements.
+Gérer la génération automatique des matricules, des statuts, et des numéros de versement.
+Intégration	Email
+Configurer l'envoi des e-mails via SMTP Gmail.
+Générer et attacher le PDF du reçu dans les e-mails.
+Tests	et	Validation	
+Effectuer des tests complets pour s'assurer que l'application fonctionne comme prévu.
+Valider les formulaires pour éviter l'enregistrement de données incorrectes ou incomplètes.
+Détails des Champs pour la Gestion des Étudiants
+Champs	de	l'Étudiant
+v Nom : Saisi par l'utilisateur.
+v Prénom : Saisi par l'utilisateur.
+v Email : Saisi par l'utilisateur.
+v Niveau : Choix parmi une liste déroulante (L1, L2, L3).
+v Nom du parent : Saisi par l'utilisateur.
+v Email du parent : Saisi par l'utilisateur.
+v Matricule : Généré automatiquement selon le format suivant : les deux derniers chiffres de 
+l'année en cours suivis par la lettre correspondant au niveau (B1, B2, B3), et un numéro 
+séquentiel de quatre chiffres (exemple : pour le troisième étudiant en B2 en 2024, le 
+matricule serait 24B2003).
+v Statut : Calculé automatiquement basé sur le reste de la pension à payer :
+o "Insolvable" si le reste de la pension > 50% de la pension totale.
+o "En cours" si le reste de la pension est entre 1% et 50%.
+o "Solvable" si le reste de la pension est 0.
+v Reste de la pension à payer : Montant initial défini lors de la création de l'étudiant, ajusté à 
+chaque versement.
+v Date d’inscription: Date du jour, non modifiable et calculée automatiquement
+Processus	de	Création	d'un	Étudiant
+v Lorsque l'utilisateur sélectionne "Nouveau" sous le menu "Étudiant", un UserForm s'ouvre 
+avec les champs nécessaires.
+v Après la saisie des données par l'utilisateur, le matricule et le statut sont générés selon les 
+règles définies.
+v Le bouton "Enregistrer" du UserForm valide les données saisies, calcule les champs 
+nécessaires et les stocke dans une feuille Excel dédiée
+Ecole Supérieur Française Keyce Informatique & Intelligence Artificielle
+Gestion des Versements
+Champs	de	Versement	
+v Matricule de l'étudiant : Sélectionné à partir d'une liste déroulante des étudiants inscrits.
+v Montant versé : Saisi par l'utilisateur.
+v Date du versement : Date du jour, non modifiable et calculée automatiquement.
+v Numéro du versement : Généré automatiquement. Format incluant la date et un numéro 
+séquentiel (exemple : pour le troisième versement le 14 mai 2024, le code serait 
+240514V003).
+Processus	de	Création	d'un	Versement
+v Sélection de "Nouveau" sous le menu "Versement" ouvre un UserForm pour saisir les 
+informations du versement.
+v À chaque versement enregistré, l'application met à jour le "reste de la pension" de l'étudiant 
+correspondant et ajuste son statut si nécessaire.
+v Un reçu PDF est généré et envoyé par email au parent avec copie à l'étudiant.
+Bonus (Optionnel Presque) 
+v Option 1 : Utiliser l'API de Google Gemini pour générer le contenu des e-mails.il s’agira de 
+faire appel à cette api en envoyant comme prompt les emails devant constituer le mail (nom 
+étudiants et parent, montant du versement, date versement, quantième versement pour cet 
+étudiants) puis demande au LLM d’en faire un mail professionnel
+v Option 2 : Ajouter des graphiques statistiques pour visualiser les données des étudiants et 
+des versements. Il s’agira d’afficher une diagramme circulaire représentant les étudiants par 
+statut sur la page lister du menu étudiant et un diagramme en bande représentant les montant 
+verse par jour sur la page lister versement.
+PS : le choix d’une option1 est obligatoire et sera considéré dans l’évaluation, dès ce choix 
+effectue l’autre option devient facultatif et sera considéré si fait comme bonus.
+Conseils et Recommandations
+v Assurer une documentation claire et détaillée du code pour faciliter la maintenance et les 
+évolutions futures.
+v Respecter les bonnes pratiques de programmation VBA, notamment la gestion des erreurs et 
+l'optimisation des performances.
+v Tester l'application dans divers scénarios pour garantir sa fiabilité et sa robustesse

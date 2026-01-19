@@ -1,0 +1,91 @@
+Bonjour, j'aurais besoin de ton aide,l'année passée ,nous avons effectuer un projet en VBA, cette année notre professeur de c# nous a demandé de refaire le meme projet mais en c# , en gros il permettait de gérer les étudiants, leur scolarité , générer les reçs et envoyer via mail.Pour l'instant,commencçons avec AddStudent qui doit me permettre d'ajouter des étudiants,voici les informations: AddStudent est composé de: label1,label2,label3,label4,label5,label6,label7,label8,label9,label10,label11,label12, On a aussi:textBox1 pour le nom,textBox2 pour le prenom,textBox3 pour la date de naissance et à coté il y'a dateTimePicker1(ici j'aimerais que lorsque l'utilisateur sélectionne une date ça part automatqiuement dans textBox3),textBox4 pour l'email,textBox5 pour le nom du parent,textBox6 pour l'email du parent,textBox7 est pour la date d'inscription (ici je voudrais que dès qu'on lance le formulaire,on récupère automatiquement la date de la machine jusqu'à la minute près et on l'affiche là bas),ComboBox1 qui a 03 valeurs :B1,B2,B3.et on a après textBox8,textBox9,textBox10 (ici ces 03 textBox serviront à afficher le prochain matricule de l'étudiant qu'on va ajouter en fonction de sa classe,textBox8 pour B1,textBox9 pour B2,textBox10 pour B3: ici je veux que dès qu'on lance le programme on part dans le fichier data.csv qui est dans le meme dossier,on part à la feuille nommé data,dans cette feuille la 1ère colonne est celle du matricule,je veux que le programme fouillle dans cette colonne les derniers matricules pour chaque classe, par exemple si le programme voit que pour B1 le dernier étudiant à pour matricule 24B1001 , dans le programme on affichera dans textBox8 24B1002, de meme pour les autres classes (B2 et B3)), ça c'était la première tache, il y'en a une seconde je veux que lorsque l'utilisateur va cliquer sur le bouton ADD qui est button1: ça prend la valeur de ComboBox1 si c'est B1 on prend la valeur de textBox8 qui est le matricule de l eleve s'il est de B1,on prend cela et on écrit cela dans le fichier data.csv, la feuille nommée data, dans la 1ère colonne qui est le matricule, on voit la dernière ligne vide et on écrit cela là bas,toujours dans le cas ou l'eleve est de b1 on va mettre comme reste à payer 1000000 dans la colonne J, ...pour b2 le reste sera 2000000,...pour b3 le reste 3000000 et aussi on va prendre la valeur de textBox1 qui est le nom et mettre dans la colonne B de la meme ligne du matricule qu'on vient d'entrer,textBox2 qui est le prenom dans la 3ème colonne,textBox3 qui est la date de naissance dans la 4ème colonne,textBox4 qui est l'email dans la 5ème colonne,textBox5 nom du parent dans la 6ème colonne,textBox6 email parent dans la 7ème colonne,textBox7 qui est la date d'inscription dans la 11ème colonne , la valeur de comboBox1 qui est le niveau dans la 08ème colonne et par défaut on doit mettre dans la 09ème colonne "INSOLVABLE";;;;Et aussi tu devras vérifier que lorsqu'on va cliquer sur le bouton tous les champs on été rempli sinon on affiche un message d'erreur 
+
+
+
+************************************************************************
+maintenant on va faire le form OtherOption.cs qui va permettre de rechercher,supprimer, mettre à jour en fonction du matricue entré , genre voici le fonctionnement on a textBox1 dans lequel l'utilisateur va entrer le matricule qu'il recherche, lorsqu'il va taper sur button2, on part dans le fichier data.csv ( feuille nomée data): dans la 1ère colonne des matricules, on cherche le matricule, si on trouve on prend la valeur de la 2ème colonne on affiche dans textBox2,03ème colonne dans textBox15,04ème colonne dans textBox3,05ème colonne dans textBox4,06ème colonne dans textBox5,07ème colonne dans textBox6 et 08ème colonne dans comboBox1, cela doit se passer si je clique sur le bouton search qui est button2, lorsque je clique sur button4 qui est delete ça supprime la ligne dont l ematricule est celui entré à textBox1, le button5 reinitialise tous les champs,button3 permet de mettre à jour les valeurs, et button6 ferme la fenetre, voici le code 
+************************************************************************
+maintenant on va faire le form OtherOption.cs qui va permettre de rechercher, genre voici le fonctionnement on a textBox1 dans lequel l'utilisateur va entrer le matricule qu'il recherche, lorsqu'il va taper sur button2, on part dans le fichier data.csv ( feuille nomée data): dans la 1ère colonne des matricules, on cherche le matricule, si on trouve on prend la valeur de la 2ème colonne on affiche dans textBox2,03ème colonne dans textBox15,04ème colonne dans textBox3,05ème colonne dans textBox4,06ème colonne dans textBox5,07ème colonne dans textBox6 et 08ème colonne dans comboBox1, cela doit se passer si je clique sur le bouton search qui est button2, donne moi une fonction qui fait cela et la syntaxe pour l'appler à mettre dans le button click  
+********************************************
+********************************************
+J'aurais besoin que tu modifies le code ajouter de manière à ce que cela se connecte à une bd nommée univ , avec une table students qui a 11 colonnes (les memes que dans le fichier data.csv,on fonctionne en local , l'utilisateur est root et io n'y a aucun mot de passe , la disposition des colonnes est la meme que dans le fichier excel datat)
+****************************************************************************************************
+Bonjour,j'aurais besoin de ton aide, je travaille sur c# dans visual studio, je configure une fonctionnalité qui va permettre d'afficher les informations des étudiants. voici le scénario de fonctionnement::l'utilisateur va entrer un matricule dans textBox1 (les matricules sont stocké en majuscule),lorsqu'il va appiyer sur le bouton search, on prend la valeur de textBox1 on part dans le fichier data.csv, (dans la feuille data), dans cette feuille la 1ère colonne est celle des id ou matricules , sur la meme ligne on prend la 2ème colonne (nom) on affiche dans textBox2, sur la meme ligne on prend la valeur de la 03ème colonne (prenom) et on affiche dans textBox15,sur la meme ligne on prend la 4ème colonne (date de naissance)et on attribue cela à dateTimePicker1,sur la meme ligne on prend la valeur de la 5ème colonne (email) et on afiiche dans  textBox4, pour la 06ème colonne (nom_parent) on ajoute dans textBox5,pour la 7ème colonne (email_parent)on affiche dans textBox6,pour la 08ème colonne (level)on affiche dans ComboBox1, donne moi une fonction qui fait cela et le code qui l'appelle 
+*********************************************************************
+***********************************************************
+j'aurais besoin que tu m'aides ,je voudrais un code en c# qui va me permettre d'afficher les elements de data.csv, feuille nommé data, dans cette feuille la 1ère colonne est le ID	, le 2ème NOM,3ème	PRENOM	,4ème DATE  DE NAISSANCE,5ème	EMAIL	,6ème NOM_PARENT,7ème	EMAIL_PARENT ,8ème	NIVEAU,9ème	STATUT,10ème	RESTE	,11ème DATE_INSCRIPTION  ( ici ceux sont les entetes ).  et voici mon code c#   :: using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace GestionEtudiant
+{
+    public partial class StudentList : Form
+    {
+        public StudentList()
+        {
+            InitializeComponent();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void StudentList_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void listView1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+    }
+}
+
+******************************
+*****************************
+Je suis au niveau de la fenetre qui va permetrre d afficher la liste des etudiants, les trier , faire une recherche. la fenetre est composé dun textBox1,comboBox1,button1 et un listVieuw1. la comboBox a 
+04 valeurs : ID,NOM,PRENOM,STATUT. je veux que si par exemple l'utilisateur choisit la valeur ID dans comboBox1 on prend la valeur de textBox1, on part dans le fichier data.csv dans la feuille nommé data, dans cette feuille la 1ère colonne est le ID   , le 2ème NOM,3ème  PRENOM  ,4ème DATE  DE NAISSANCE,5ème   EMAIL   ,6ème NOM_PARENT,7ème   EMAIL_PARENT ,8ème  NIVEAU,9ème STATUT,10ème    RESTE   ,11ème DATE_INSCRIPTION  ( ici ceux sont les entetes ) puis on doit afficher cela dans la listVieuw1
+*****************************************
+je veux un code qui va permettre que lorsque le lance le foumlaire AddMoney.cs, il y'a un element comboBox1 , dans cet element , on doit afficher le matricule,nom,prenom ( on part dans le fichier data.csv dans la feuille nommé data, dans cette feuille la 1ère colonne est le ID   , le 2ème NOM,3ème  PRENOM) et on doit pouvoir selectionner cela , lorsqu'on clique sur un ça met directement cela dans textbox1
+*******************************************
+*******************************************
+je veux le code d'une fonction qui va me permmettre que lorsque je clique sur le button1 ça prend la valeur du matricule entré dans textBox1, ça part dans le fichier data.csv, dans la feuille nommée data, dans cette feuille , la première colonne est celle des matricules qu'on va chercher, si on trouve un matricule correspondant à textBox1, on part dans la 10 colonne qui est celle du reste à payer, on va retirer à reste la valeur entré à textBox2,  et aussi lorsque le reste sera égal à 0 on va mettre dans la 09ème colonne et on remplace la valeur présente par solvable  (tu devras ajouter des test du genre que si le matricule est du genre 24B1X  avec x allant de 001 à 999, la valeur de textBox2 ne doit pas surpasser 1000000, si le matricule est du genre 24B2x vec x allant de 001 à 999, la valeur de textBox2 ne doit pas surpasser 2000000,e si le matricule est du genre 24B3X avec x allant de 001 à 999, la valeur de textBox2 ne doit pas surpasser 300000) si on ne respecte pas les conditions on ne modidie pas le reste.
+voici les autres caractéristiques: pour chaque transaction , on va partir dans le fihier nommée money.xlsx, dans la feuille nommée Feuil1 dans la 1ère colonne on ajoutera à la dernière ligne un numéro de versemet qui sera automatqiuement génére sous la forme 241111vx avec x allant de 0001à 9999 (il ne doit pas y'avoir 02 memes numéeos de versement),on va prendre le matricule entré à textBox1 si et seulement si la reduction de reste a deja eu lieu on met cela dans la 02ème colonne de money.xlsx, on va prendre la valeur de textBox2 toujours en respectant la condition et mettre cela dans la 03ème colonne , et aussi on prend la 10 colonne (dans data.csv ) qui est le reste apres la reduction on prend cela et on doit mettre cela dans money.xlsx (04ème colonne) et on prend la valeur de textBox3 qu'on part mettre dans la 05ème colonne dans money.xlsx
+
+*************************
+*************************
+maitenant je veux le code d'une fonction qui lors de chaque clic si la première pour chaque transaction , on va partir dans le fihier nommée money.xlsx, dans la feuille nommée Feuil1 dans la 1ère colonne on ajoutera à la dernière ligne un numéro de versemet qui sera automatqiuement génére sous la forme 241111vx avec x allant de 0001à 9999 (il ne doit pas y'avoir 02 memes numéeos de versement),on va prendre la valeur de textBox1 qui est le matricule partir dans le fichier data.csv (la feuille ommé data) , dans la 1ère colonne correspondant au matricule, on cherche celui qui correspond si on trouve on prend en memoire le matricule, le nom qui est à la 02ème colonne, le prenom à la 03 ème colonne ,le reste à la 10 ème colonne, on part dans le fichier money.xlsx, on met cela dans la dernière ligne dans la feuille nommée Feuil1, on met le numéro de versement dans la 1ère colonne,le student id qui était dans textBox1 dans la colonne 2, le nom pris dans le fichier data on met dans la colonne 3, le prenom dans la colonne 4, le montant du payement entré dans le textBox2 dans la 05ème colonne,le reste qu'o avait pris dans data.csv o  met dans la 06ème colonne, et dans la 07ème colonne on met la valeur de textBox3
+***********************************
+**********************************
+maintenant je voudrais le code d'une fonction remplirrecu qui va partir dans le fichier money.xlsx, dans la Feuil1, prendre la dernière ligne rempli du tableau, partir à la 3ème colonne qui est le nom, partir à la 4ème colonne qui est le prenom et partir mettre les 02 là dans la cellule D7 de la Feuil2, On prend aussi la valeur de la 1ère colonne on met dans D5 la Feuil2,on prend son matricule qui est dans la 02ème colonne on met cela dans D10 la Feuil2,la valeur de la 05ème colonne dans D22 la Feuil2 qui est le montant à payer, la valeur de la 06ème colonne dans D24  la Feuil2 qui est le reste
+***************************************
+************************************
+maintenant nous devons faire une fonction qui va prendre la valeur de textBox1 qui est le matricule aller dans le fichier data.csv  , la feuille nomée data , on pars à la première colonne on cherche le matricule correspondant , si on trouve sur la meme ligne on part à la 05ème colonne de la meme ligne, on prend en memoire l email de l'eleve, toujours sur la meme ligne , on part à la 07 ème colonne qui est l'email du parent on prend cela en memoire, on part dans money.xlsx, là bas se trouve une feuille nomée "Feuil2" qu'on va d'abord exporter sous forme pdf dans un dossier recu, par là suite en sachant que j'ai déjà mon adresse mail connecté à outlook, on va envoyer le mail à l'adresse mail du parent plus le fichier du recu, et en copie on envoie cela à l'adresse mail de l'eleve ("avec un message que tu vas trouver pour accompagner le fichier joint")
+
+****************************
+****************************
+T'as vu le travail qu'o avait fait dans StudentList ( genre permettre au list vieuw de ressortir les elemnst du tableau plus la fonctionnalité de recherche), je voudrais que tu arranges le code de FinancialList de manière à ce que ca fasse resoortir les informations stockées dans finance.xslx (Feuil1), on a la colonne 1 qui est le BILL NUMBER, la colonne 2 le student ID, la colonne 3 le nom, la colonne 4 le prenom, la colonne 5 le amount pay, la colonne 6 le rest, la colonne 7 la date du versement ( tu dois aussi ajouter la fonctionalité de recherche ) voici le code de StudentList et celui de FinancialList:
+******************************
+******************************
+Bonjour, j'aurais besoin de ton aide,je dois ajouter une option qui doit permettre que lorsque je clique sur un bouton , ACTUALISER, un garphe apparait. un diagramme en bande qui  doit representer les montant versés par jour, on doit prendre les données dans le fichier finance.xlsx, dans ce fichier o, doit partir après l entete sur toutes les lignes , on part dans la colonne 5 (qui represente le montant versu pour chaque versement et tu compares les dates,bref fais comme tu peux )on a l'élément chart1 , button2 pour actualiser 
+******************************
+******************************
+je veux le code d'une fonction et le cod epour l'appler : une fonction qui va prendre la valeur de textBox1 qui est le matricule aller dans le fichier data.csv  , la feuille nomée data , on pars à la première colonne on cherche le matricule correspondant , si on trouve sur la meme ligne on part à la 05ème colonne de la meme ligne, on prend en memoire l email de l'eleve, toujours sur la meme ligne , on part à la 07 ème colonne qui est l'email du parent on prend cela en memoire, on part dans money.xlsx, là bas se trouve une feuille nomée "Feuil2" qu'on va d'abord exporter sous forme pdf dans un dossier recu, par là suite je vais me connecter à mon adresse mail google via un mot de passe d'application, on va envoyer le mail à l'adresse mail du parent plus le fichier du recu, et en copie on envoie cela à l'adresse mail de l'eleve ("avec un message que tu vas trouver pour accompagner le fichier joint")

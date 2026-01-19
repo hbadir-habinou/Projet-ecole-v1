@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\equationgraphique\\resolutionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|solutionrelative:equationgraphique\\resolutionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|e:\\keyce\\bachelor2\\c#\\projet\\equationgraphique\\equationgraphique\\equationgraphique\\resolutionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|solutionrelative:equationgraphique\\resolutionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\equationgraphique\\generationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|solutionrelative:equationgraphique\\generationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\equationgraphique\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|solutionrelative:equationgraphique\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\equationgraphique\\functions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|solutionrelative:equationgraphique\\functions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\equationgraphique\\generationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|solutionrelative:equationgraphique\\generationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\equationgraphique\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|solutionrelative:equationgraphique\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\equationgraphique\\resolutionform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|solutionrelative:equationgraphique\\resolutionform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\equationgraphique\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3CEEF1-31CF-42C5-8DB7-D94DB27D6247}|EquationGraphique\\EquationGraphique.csproj|solutionrelative:equationgraphique\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ResolutionForm.cs [Design]",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\ResolutionForm.cs",
+              "RelativeDocumentMoniker": "EquationGraphique\\ResolutionForm.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\ResolutionForm.cs [Design]",
+              "RelativeToolTip": "EquationGraphique\\ResolutionForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T07:30:29.655Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResolutionForm.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\ResolutionForm.cs",
+              "RelativeDocumentMoniker": "EquationGraphique\\ResolutionForm.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\ResolutionForm.cs",
+              "RelativeToolTip": "EquationGraphique\\ResolutionForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T10:20:04.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenerationForm.cs [Design]",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\GenerationForm.cs",
+              "RelativeDocumentMoniker": "EquationGraphique\\GenerationForm.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\GenerationForm.cs [Design]",
+              "RelativeToolTip": "EquationGraphique\\GenerationForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T07:18:07.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Functions.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\Functions.cs",
+              "RelativeDocumentMoniker": "EquationGraphique\\Functions.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\Functions.cs",
+              "RelativeToolTip": "EquationGraphique\\Functions.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T10:19:06.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\Form1.cs",
+              "RelativeDocumentMoniker": "EquationGraphique\\Form1.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\Form1.cs [Design]",
+              "RelativeToolTip": "EquationGraphique\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T06:50:18.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GenerationForm.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\GenerationForm.cs",
+              "RelativeDocumentMoniker": "EquationGraphique\\GenerationForm.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\GenerationForm.cs",
+              "RelativeToolTip": "EquationGraphique\\GenerationForm.cs",
+              "ViewState": "AgIAACAAAABAMzMzMzMqwDkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T06:30:12.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\Form1.cs",
+              "RelativeDocumentMoniker": "EquationGraphique\\Form1.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\Form1.cs",
+              "RelativeToolTip": "EquationGraphique\\Form1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAACcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:07:51.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResolutionForm.Designer.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\ResolutionForm.Designer.cs",
+              "RelativeDocumentMoniker": "EquationGraphique\\ResolutionForm.Designer.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\ResolutionForm.Designer.cs",
+              "RelativeToolTip": "EquationGraphique\\ResolutionForm.Designer.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T20:51:05.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "EquationGraphique\\Form1.Designer.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\EquationGraphique\\EquationGraphique\\EquationGraphique\\Form1.Designer.cs",
+              "RelativeToolTip": "EquationGraphique\\Form1.Designer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T13:56:48.812Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

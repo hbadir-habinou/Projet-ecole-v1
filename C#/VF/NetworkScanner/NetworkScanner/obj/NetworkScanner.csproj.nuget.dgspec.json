@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\KEYCE\\BACHELOR2\\C#\\VF\\NetworkScanner\\NetworkScanner\\NetworkScanner.csproj": {}
+  },
+  "projects": {
+    "E:\\KEYCE\\BACHELOR2\\C#\\VF\\NetworkScanner\\NetworkScanner\\NetworkScanner.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\KEYCE\\BACHELOR2\\C#\\VF\\NetworkScanner\\NetworkScanner\\NetworkScanner.csproj",
+        "projectName": "NetworkScanner",
+        "projectPath": "E:\\KEYCE\\BACHELOR2\\C#\\VF\\NetworkScanner\\NetworkScanner\\NetworkScanner.csproj",
+        "packagesPath": "C:\\Users\\Raman\\.nuget\\packages\\",
+        "outputPath": "E:\\KEYCE\\BACHELOR2\\C#\\VF\\NetworkScanner\\NetworkScanner\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Raman\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net472": {
+          "dependencies": {
+            "CommunityToolkit.WinUI.Notifications": {
+              "target": "Package",
+              "version": "[7.1.2, )"
+            },
+            "System.Xml.ReaderWriter": {
+              "target": "Package",
+              "version": "[4.3.1, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        },
+        "win-arm64": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

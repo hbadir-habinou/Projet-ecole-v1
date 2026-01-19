@@ -1,0 +1,47 @@
+package com.Management.Client.controller;
+
+import com.Management.Client.entity.Client;
+import com.Management.Client.service.ClientService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+
+@Controller
+public class ClientController {
+
+    @Autowired
+    private ClientService clientService;
+
+    @PostMapping("/client/login")
+    public String loginClient(@RequestParam String email,
+                              @RequestParam String password,
+                              Model model) {
+        // Vérifier si le client existe
+        if (clientService.verifierClient(email, password)) {
+            // Si le client existe, rediriger vers /produits
+            return "redirect:/produits";
+        } else {
+            // Sinon, afficher un message d'erreur
+            model.addAttribute("error", "Email ou mot de passe incorrect.");
+            return "client/login";
+        }
+    }
+
+    @PostMapping("/client/register")
+    public String registerClient(@RequestParam String nom,
+                                 @RequestParam String email,
+                                 @RequestParam String adresse,
+                                 @RequestParam String password,
+                                 Model model) {
+        // Créer un nouvel objet Client
+        Client newClient = new Client(nom, email, adresse, password);
+
+        // Enregistrer le client dans la base de données
+        clientService.enregistrerClient(newClient);
+
+        // Rediriger vers la page de login après l'inscription
+        return "/client/login";
+    }
+}

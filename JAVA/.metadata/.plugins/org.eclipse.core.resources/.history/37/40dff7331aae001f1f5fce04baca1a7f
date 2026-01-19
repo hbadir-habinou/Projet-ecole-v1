@@ -1,0 +1,29 @@
+package com.Management.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.*;
+import com.Management.entity.EntityProduit;
+import com.Management.service.ProduitService;
+
+@Controller
+@RequestMapping("/admin")
+public class ProduitController {
+
+    @Autowired
+    private ProduitService produitService;
+
+    @GetMapping("/stock")
+    public String afficherPageStock(Model model) {
+        model.addAttribute("produit", new EntityProduit());
+        return "admin/stock";
+    }
+
+    @PostMapping("/ajouter-produit")
+    public String ajouterProduit(@ModelAttribute("produit") EntityProduit produit, Model model) {
+        produitService.ajouterProduit(produit);
+        model.addAttribute("message", "Produit ajouté avec succès !");
+        return "redirect:/admin/stock";
+    }
+}

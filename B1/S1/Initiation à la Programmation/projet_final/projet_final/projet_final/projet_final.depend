@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1703003752 source:f:\keyce ecole\initiation à la programmation\projet_final\projet_final\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"structure.h"
+	"files_utils.h"
+	"data_processing.h"
+
+1703003674 f:\keyce ecole\initiation à la programmation\projet_final\projet_final\structure.h
+	<stdio.h>
+	<stdbool.h>
+
+1703003792 f:\keyce ecole\initiation à la programmation\projet_final\projet_final\files_utils.h
+	<stdio.h>
+	<stdlib.h>
+	"structure.h"
+
+1703003804 f:\keyce ecole\initiation à la programmation\projet_final\projet_final\data_processing.h
+	"structure.h"
+

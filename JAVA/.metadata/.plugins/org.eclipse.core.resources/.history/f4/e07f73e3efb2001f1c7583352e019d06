@@ -1,0 +1,72 @@
+package com.Management.Client.controller;
+
+import com.Management.Client.entity.CustomerProduit;
+import com.Management.Client.service.ClientService;
+import com.Management.Client.service.CustomerProduitService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+
+import java.time.LocalDate;
+
+@Controller
+public class CustomerProduitController {
+
+    @Autowired
+    private CustomerProduitService service;
+
+    @Autowired
+    private ClientService clientService;
+
+    @GetMapping("/produits")
+    public String viewProduitsPage(Model model) {
+        model.addAttribute("listProduits", service.getAllProduits());
+        return "client/produit";
+    }
+
+    @GetMapping("/produits/{id}")
+    public String afficherDétails(@PathVariable Long id, Model model) {
+        CustomerProduit produit = service.getProduitById(id);
+        model.addAttribute("produit", produit);
+        return "client/produitDetails";
+    }
+
+    @GetMapping("/passercommande/{id}")
+    public String passerCommande(@PathVariable Long id, Model model) {
+        CustomerProduit produit = service.getProduitById(id);
+        model.addAttribute("produit", produit);
+        model.addAttribute("date", LocalDate.now());
+        model.addAttribute("statut", "EN ATTENTE");
+        return "client/passercommande";
+    }
+
+    @PostMapping("/passercommande")
+    public String soumettreCommande(@RequestParam String email,
+                                    @RequestParam String password,
+                                    @RequestParam Long idProduit,
+                                    @RequestParam String nomProduit,
+                                    @RequestParam Double prix,
+                                    @RequestParam Integer quantite,
+                                    @RequestParam LocalDate dateCommande,
+                                    Model model) {
+        try {
+            // Enregistrer la commande via le service
+            clientService.enregistrerCommande(email, password, idProduit, nomProduit, prix, quantite, dateCommande);
+            
+            // Ajouter un message de succès
+            model.addAttribute("success", "Commande passée avec succès!");
+            
+            // Redirection vers le mapping /client/login
+            return "redirect:/produits";
+        } catch (IllegalArgumentException e) {
+            // En cas d'erreur, on reste sur la page actuelle avec le message d'erreur
+            model.addAttribute("error", e.getMessage());
+            return "client/passercommande"; // Page actuelle
+        }
+    }
+
+}

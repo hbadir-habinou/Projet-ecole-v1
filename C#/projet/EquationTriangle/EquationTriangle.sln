@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EquationTriangle", "EquationTriangle\EquationTriangle.csproj", "{B009827C-B4BE-46C1-8C6E-1C23E6BBFFF5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B009827C-B4BE-46C1-8C6E-1C23E6BBFFF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B009827C-B4BE-46C1-8C6E-1C23E6BBFFF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B009827C-B4BE-46C1-8C6E-1C23E6BBFFF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B009827C-B4BE-46C1-8C6E-1C23E6BBFFF5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4BD0BB27-52AE-4215-87B2-C1810305AC5F}
+	EndGlobalSection
+EndGlobal

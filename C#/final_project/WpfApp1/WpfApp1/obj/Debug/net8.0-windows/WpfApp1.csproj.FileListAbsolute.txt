@@ -1,0 +1,4 @@
+E:\KEYCE\BACHELOR2\C#\final_project\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\App.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.cache
+E:\KEYCE\BACHELOR2\C#\final_project\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.lref

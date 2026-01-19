@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\V2\\EquationTriangle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{213A3C92-8B82-4322-B238-77FE16A64CCE}|EquationTriangle\\EquationTriangle.csproj|e:\\keyce\\bachelor2\\c#\\projet\\v2\\equationtriangle\\equationtriangle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{213A3C92-8B82-4322-B238-77FE16A64CCE}|EquationTriangle\\EquationTriangle.csproj|solutionrelative:equationtriangle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{213A3C92-8B82-4322-B238-77FE16A64CCE}|EquationTriangle\\EquationTriangle.csproj|e:\\keyce\\bachelor2\\c#\\projet\\v2\\equationtriangle\\equationtriangle\\mathoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{213A3C92-8B82-4322-B238-77FE16A64CCE}|EquationTriangle\\EquationTriangle.csproj|solutionrelative:equationtriangle\\mathoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MathOperations.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\V2\\EquationTriangle\\EquationTriangle\\MathOperations.cs",
+              "RelativeDocumentMoniker": "EquationTriangle\\MathOperations.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\V2\\EquationTriangle\\EquationTriangle\\MathOperations.cs",
+              "RelativeToolTip": "EquationTriangle\\MathOperations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-25T08:39:10.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\V2\\EquationTriangle\\EquationTriangle\\Program.cs",
+              "RelativeDocumentMoniker": "EquationTriangle\\Program.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\V2\\EquationTriangle\\EquationTriangle\\Program.cs",
+              "RelativeToolTip": "EquationTriangle\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-25T08:37:31.109Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

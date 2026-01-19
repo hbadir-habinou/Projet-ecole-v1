@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\gestionetudiant\\gestionetudiant\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|solutionrelative:gestionetudiant\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\gestionetudiant\\financiallist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|solutionrelative:gestionetudiant\\financiallist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\gestionetudiant\\financiallist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|solutionrelative:gestionetudiant\\financiallist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\gestionetudiant\\addmoney.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|solutionrelative:gestionetudiant\\addmoney.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\gestionetudiant\\gestionetudiant\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|solutionrelative:gestionetudiant\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\gestionetudiant\\gestionetudiant\\addmoney.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|solutionrelative:gestionetudiant\\addmoney.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\gestionetudiant\\othersoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|solutionrelative:gestionetudiant\\othersoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\gestionetudiant\\studentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|solutionrelative:gestionetudiant\\studentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\gestionetudiant\\studentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51A6EA7E-4C12-471D-B2D6-15A94B0F211D}|GestionEtudiant\\GestionEtudiant.csproj|solutionrelative:gestionetudiant\\studentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FinancialList.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\FinancialList.cs",
+              "RelativeDocumentMoniker": "GestionEtudiant\\FinancialList.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\FinancialList.cs*",
+              "RelativeToolTip": "GestionEtudiant\\FinancialList.cs*",
+              "ViewState": "AgIAALIAAAAAAAAAAAAAAPYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-16T12:00:00.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddStudent.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\AddStudent.cs",
+              "RelativeDocumentMoniker": "GestionEtudiant\\AddStudent.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\AddStudent.cs*",
+              "RelativeToolTip": "GestionEtudiant\\AddStudent.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-16T10:18:50.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FinancialList.cs [Design]",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\FinancialList.cs",
+              "RelativeDocumentMoniker": "GestionEtudiant\\FinancialList.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\FinancialList.cs [Design]*",
+              "RelativeToolTip": "GestionEtudiant\\FinancialList.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T11:34:10.587Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddStudent.cs [Design]",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\AddStudent.cs",
+              "RelativeDocumentMoniker": "GestionEtudiant\\AddStudent.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\AddStudent.cs [Design]*",
+              "RelativeToolTip": "GestionEtudiant\\AddStudent.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T11:33:52.439Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddMoney.cs [Design]",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\AddMoney.cs",
+              "RelativeDocumentMoniker": "GestionEtudiant\\AddMoney.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\AddMoney.cs [Design]*",
+              "RelativeToolTip": "GestionEtudiant\\AddMoney.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T11:33:31.097Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddMoney.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\AddMoney.cs",
+              "RelativeDocumentMoniker": "GestionEtudiant\\AddMoney.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\AddMoney.cs*",
+              "RelativeToolTip": "GestionEtudiant\\AddMoney.cs*",
+              "ViewState": "AgIAANQBAAAAAAAAAAAQwNUBAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T06:27:21.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OthersOption.cs [Design]",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\OthersOption.cs",
+              "RelativeDocumentMoniker": "GestionEtudiant\\OthersOption.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\OthersOption.cs [Design]*",
+              "RelativeToolTip": "GestionEtudiant\\OthersOption.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T11:34:22.943Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentList.cs [Design]",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\StudentList.cs",
+              "RelativeDocumentMoniker": "GestionEtudiant\\StudentList.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\StudentList.cs [Design]*",
+              "RelativeToolTip": "GestionEtudiant\\StudentList.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T11:34:41.987Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentList.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\StudentList.cs",
+              "RelativeDocumentMoniker": "GestionEtudiant\\StudentList.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\GestionEtudiant\\GestionEtudiant\\StudentList.cs*",
+              "RelativeToolTip": "GestionEtudiant\\StudentList.cs*",
+              "ViewState": "AgIAABQBAAAAAAAAAAAkwCsBAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T11:17:58.048Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

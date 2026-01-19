@@ -1,0 +1,14 @@
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\bin\Debug\net8.0\EQUATION.exe
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\bin\Debug\net8.0\EQUATION.deps.json
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\bin\Debug\net8.0\EQUATION.runtimeconfig.json
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\bin\Debug\net8.0\EQUATION.dll
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\bin\Debug\net8.0\EQUATION.pdb
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\obj\Debug\net8.0\EQUATION.GeneratedMSBuildEditorConfig.editorconfig
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\obj\Debug\net8.0\EQUATION.AssemblyInfoInputs.cache
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\obj\Debug\net8.0\EQUATION.AssemblyInfo.cs
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\obj\Debug\net8.0\EQUATION.csproj.CoreCompileInputs.cache
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\obj\Debug\net8.0\EQUATION.dll
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\obj\Debug\net8.0\refint\EQUATION.dll
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\obj\Debug\net8.0\EQUATION.pdb
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\obj\Debug\net8.0\EQUATION.genruntimeconfig.cache
+E:\KEYCE\BACHELOR2\C#\projet\EQUATION\EQUATION\obj\Debug\net8.0\ref\EQUATION.dll

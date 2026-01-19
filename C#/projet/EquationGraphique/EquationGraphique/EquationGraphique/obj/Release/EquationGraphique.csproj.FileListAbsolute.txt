@@ -1,0 +1,16 @@
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\bin\Release\EquationGraphique.exe.config
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\bin\Release\EquationGraphique.exe
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\bin\Release\EquationGraphique.pdb
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.csproj.AssemblyReference.cache
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.Form1.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.GenerationForm.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.Properties.Resources.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.ResolutionForm.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.csproj.GenerateResource.cache
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.csproj.CoreCompileInputs.cache
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.exe
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.pdb
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.res.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.Resource1.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.Resource2.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Release\EquationGraphique.Resource3.resources

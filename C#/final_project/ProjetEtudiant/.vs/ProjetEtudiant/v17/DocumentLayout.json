@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21551D63-BC17-4E42-BCB5-0EE0FFEDCD43}|ProjetEtudiant\\ProjetEtudiant.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\projetetudiant\\projetetudiant\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21551D63-BC17-4E42-BCB5-0EE0FFEDCD43}|ProjetEtudiant\\ProjetEtudiant.csproj|solutionrelative:projetetudiant\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21551D63-BC17-4E42-BCB5-0EE0FFEDCD43}|ProjetEtudiant\\ProjetEtudiant.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\projetetudiant\\projetetudiant\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21551D63-BC17-4E42-BCB5-0EE0FFEDCD43}|ProjetEtudiant\\ProjetEtudiant.csproj|solutionrelative:projetetudiant\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21551D63-BC17-4E42-BCB5-0EE0FFEDCD43}|ProjetEtudiant\\ProjetEtudiant.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\projetetudiant\\projetetudiant\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21551D63-BC17-4E42-BCB5-0EE0FFEDCD43}|ProjetEtudiant\\ProjetEtudiant.csproj|solutionrelative:projetetudiant\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21551D63-BC17-4E42-BCB5-0EE0FFEDCD43}|ProjetEtudiant\\ProjetEtudiant.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\projetetudiant\\projetetudiant\\projetetudiant.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{21551D63-BC17-4E42-BCB5-0EE0FFEDCD43}|ProjetEtudiant\\ProjetEtudiant.csproj|solutionrelative:projetetudiant\\projetetudiant.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21551D63-BC17-4E42-BCB5-0EE0FFEDCD43}|ProjetEtudiant\\ProjetEtudiant.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\projetetudiant\\projetetudiant\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{21551D63-BC17-4E42-BCB5-0EE0FFEDCD43}|ProjetEtudiant\\ProjetEtudiant.csproj|solutionrelative:projetetudiant\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21551D63-BC17-4E42-BCB5-0EE0FFEDCD43}|ProjetEtudiant\\ProjetEtudiant.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\projetetudiant\\projetetudiant\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21551D63-BC17-4E42-BCB5-0EE0FFEDCD43}|ProjetEtudiant\\ProjetEtudiant.csproj|solutionrelative:projetetudiant\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\ProjetEtudiant\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "ProjetEtudiant\\Services\\DatabaseService.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\ProjetEtudiant\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "ProjetEtudiant\\Services\\DatabaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T20:42:31.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\ProjetEtudiant\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "ProjetEtudiant\\Models\\Payment.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\ProjetEtudiant\\Models\\Payment.cs",
+              "RelativeToolTip": "ProjetEtudiant\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T20:32:14.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\ProjetEtudiant\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "ProjetEtudiant\\Models\\Student.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\ProjetEtudiant\\Models\\Student.cs",
+              "RelativeToolTip": "ProjetEtudiant\\Models\\Student.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T20:31:44.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjetEtudiant.csproj",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\ProjetEtudiant\\ProjetEtudiant.csproj",
+              "RelativeDocumentMoniker": "ProjetEtudiant\\ProjetEtudiant.csproj",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\ProjetEtudiant\\ProjetEtudiant.csproj",
+              "RelativeToolTip": "ProjetEtudiant\\ProjetEtudiant.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-13T20:27:44.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\ProjetEtudiant\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ProjetEtudiant\\MainWindow.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\ProjetEtudiant\\MainWindow.xaml",
+              "RelativeToolTip": "ProjetEtudiant\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-13T20:24:48.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\ProjetEtudiant\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ProjetEtudiant\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\ProjetEtudiant\\ProjetEtudiant\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ProjetEtudiant\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T20:24:31.7Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

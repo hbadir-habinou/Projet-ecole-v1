@@ -1,0 +1,13 @@
+package com.Management.Client.repository;
+
+import com.Management.Client.entity.CustomerProduit;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.Optional;
+
+@Repository
+public interface CustomerProduitRepository extends JpaRepository<CustomerProduit, Long> {
+    // Méthode pour récupérer un produit par son ID
+    Optional<CustomerProduit> findById(Long id);
+}

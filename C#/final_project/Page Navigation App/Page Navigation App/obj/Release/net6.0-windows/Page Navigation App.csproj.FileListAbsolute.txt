@@ -1,0 +1,58 @@
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Page Navigation App.exe
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\customer_page.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\home_page.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\img_customer.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\img_home.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\img_order.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\img_product.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\img_setting.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\img_shipment.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\img_transaction.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\order_page.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\product_page.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\setting_page.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\shipment_page.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\shutdown_def.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\shutdown_mo.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Images\transaction_page.png
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Page Navigation App.deps.json
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Page Navigation App.runtimeconfig.json
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Page Navigation App.dll
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\bin\Release\net6.0-windows\Page Navigation App.pdb
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Styles\Button.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Styles\Image.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Styles\Page.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Styles\Text.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\MainWindow.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Customers.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Home.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Orders.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Products.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Settings.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Shipments.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Transactions.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\App.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Page Navigation App_Content.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\GeneratedInternalTypeHelper.g.cs
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Page Navigation App_MarkupCompile.cache
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Page Navigation App_MarkupCompile.lref
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\App.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\MainWindow.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Utilities\DataTemplate.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Customers.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Home.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Orders.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Products.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Settings.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Shipments.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\View\Transactions.baml
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Page Navigation App.g.resources
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Page Navigation App.GeneratedMSBuildEditorConfig.editorconfig
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Page Navigation App.AssemblyInfoInputs.cache
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Page Navigation App.AssemblyInfo.cs
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Page Navigation App.csproj.CoreCompileInputs.cache
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Page Navigation App.dll
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\refint\Page Navigation App.dll
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Page Navigation App.pdb
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\Page Navigation App.genruntimeconfig.cache
+E:\KEYCE\BACHELOR2\C#\final_project\Page Navigation App\Page Navigation App\obj\Release\net6.0-windows\ref\Page Navigation App.dll

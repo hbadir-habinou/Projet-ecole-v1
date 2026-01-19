@@ -1,0 +1,62 @@
+bonjour, j'aurais besoin de ton aide, nous devons écrire un programme en c# capable de resoudre une équation su 2nd dégré qui est sous la forme aX²+bX+C=0, le programme doit demander les valeurs de a,b et c. le programme doit etre robuste et aussi le programme doit renvoyer des solutions qu'importe la valeur de delta, genre on est das l'ensemle des nombres complexes et aussi j'aimerais que tu écrives un truc du genre RESOLUTION DES EQUATIONS DU 2ND DEGRE
+**************
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.WriteLine("RESOLUTION DES EQUATIONS DU 2ND DEGRE");
+        
+        // Demande des coefficients a, b, et c
+        Console.Write("Entrez la valeur de a : ");
+        double a = Convert.ToDouble(Console.ReadLine());
+        
+        Console.Write("Entrez la valeur de b : ");
+        double b = Convert.ToDouble(Console.ReadLine());
+        
+        Console.Write("Entrez la valeur de c : ");
+        double c = Convert.ToDouble(Console.ReadLine());
+
+        // Vérification si a est différent de 0 (sinon ce n'est pas une équation du second degré)
+        if (a == 0)
+        {
+            Console.WriteLine("a ne peut pas être égal à 0. Ce n'est pas une équation du second degré.");
+            return;
+        }
+
+        // Calcul du discriminant (delta)
+        double delta = b * b - 4 * a * c;
+        Console.WriteLine($"\nLe discriminant (delta) est : {delta}");
+
+        // Cas où delta est positif
+        if (delta > 0)
+        {
+            double x1 = (-b + Math.Sqrt(delta)) / (2 * a);
+            double x2 = (-b - Math.Sqrt(delta)) / (2 * a);
+            Console.WriteLine($"Les solutions réelles sont : x1 = {x1} et x2 = {x2}");
+        }
+        // Cas où delta est égal à 0
+        else if (delta == 0)
+        {
+            double x = -b / (2 * a);
+            Console.WriteLine($"Il y a une solution réelle double : x = {x}");
+        }
+        // Cas où delta est négatif (solutions complexes)
+        else
+        {
+            double realPart = -b / (2 * a);
+            double imaginaryPart = Math.Sqrt(-delta) / (2 * a);
+            Console.WriteLine($"Les solutions complexes sont : x1 = {realPart} + {imaginaryPart}i et x2 = {realPart} - {imaginaryPart}i");
+        }
+    }
+}
+
+**************************************
+*************************************
+Bonjour , j aurais besoin de ton aide,notre professur de C# nous a demandé de faire un programme qui aura 02 fichiers , le 1 er fichier est le fichier principal , il demande à l'utilisateur s'il souhaite resoudre une equation du 2nd degre ou bien calculer l'aire du triangle ( 1 ou 0 ) pour chaque reponse on va appeler une fonction qui se trouve dans le 2nd fichier . Donne juste le code du 1er fichier d'abord , ja vais te poser quelques questions 
+
+
+************************************
+Pour la fonction qui sera   capable de resoudre une équation su 2nd dégré qui est sous la forme aX²+bX+C=0, le programme doit demander les valeurs de a,b et c.( si la valeur de a= 0 on dit que c'est pas une equation du 2nd degre, et on demande si la personne souhaite rsoudre une equation du Premier degre, si oui on resouds ) le programme doit etre robuste et aussi le programme doit renvoyer des solutions qu'importe la valeur de delta, genre on est das l'ensemle des nombres complexes.voici les autres restrictions dès que la partie réele est fois 0, on ne l'affiche pas de meme que la partie imaginaire, et aussi si c'est fois 1 onn'affiche pas le 1 de devant lors qu'on va présenter les résultats, le programme devra montrer l equation apres avoir obtenu a , b et c . Voici une autre restriction la demande de a b et c ne doit pas e faire séparement, elle doit les demander en meme temps du genre : Entrer les valeurs de a b et c . ils doivent etre du type double, et aussi tu devras veiller à ce que meme si l'utilisateur entre la valeur de a puis ajoute 03 fois l espace puis la valeur de b etg aussi celle de c ( qu'importe l'espace que l'utilisateur met entre les valeurs,on ne doit recuperer que les valeurs de a,b et c )
+

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\hello\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABB80090-879F-4CBF-9133-4D52AE461DD9}|HELLO\\HELLO.csproj|e:\\keyce\\bachelor2\\c#\\projet\\hello\\hello\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABB80090-879F-4CBF-9133-4D52AE461DD9}|HELLO\\HELLO.csproj|solutionrelative:hello\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\hello\\hello\\Program.cs",
+              "RelativeDocumentMoniker": "hello\\Program.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\projet\\hello\\hello\\Program.cs",
+              "RelativeToolTip": "hello\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-24T04:41:03.266Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+Microsoft Windows [version 10.0.22621.4317]
+(c) Microsoft Corporation. Tous droits réservés.
+
+C:\Users\Raman>E:
+
+E:\>cd KEYCE
+
+E:\KEYCE>cd BACHELOR2
+
+E:\KEYCE\BACHELOR2>cd C#
+
+E:\KEYCE\BACHELOR2\C#>cd projet
+
+E:\KEYCE\BACHELOR2\C#\projet>cd EquationTriangle
+
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle>cd EquationTriangle
+
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle>dotnet build
+
+Bienvenue dans .NET 8.0 !
+---------------------
+Version du kit SDK : 8.0.403
+
+Télémétrie
+---------
+Les outils .NET collectent des données d'utilisation qui nous aident à améliorer votre expérience utilisateur. Elles sont collectées par Microsoft et partagées par la communauté. Vous pouvez refuser l'adhésion à la télémétrie en affectant la valeur '1' ou 'true' à la variable d'environnement DOTNET_CLI_TELEMETRY_OPTOUT via l'interpréteur de commandes de votre choix.
+
+Pour plus d'informations sur la télémétrie des outils CLI .NET, accédez à https://aka.ms/dotnet-cli-telemetry
+
+----------------
+Installation d'un certificat de développement HTTPS ASP.NET Core.
+Pour faire confiance au certificat, exécutez 'dotnet dev-certs https --trust'
+En savoir plus sur HTTPS : https://aka.ms/dotnet-https
+
+----------------
+écrivez votre première application : https://aka.ms/dotnet-hello-world
+Découvrez les nouveautés : https://aka.ms/dotnet-whats-new
+Explorez la documentation : https://aka.ms/dotnet-docs
+signaler les problèmes et trouver une source sur GitHub : https://github.com/dotnet/core
+Utilisez « dotnet --help » pour afficher les commandes disponibles ou visitez : https://aka.ms/dotnet-cli
+--------------------------------------------------------------------------------------
+  Identification des projets à restaurer...
+  Tous les projets sont à jour pour la restauration.
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\MathOperations.cs(19,28): warning CS8600: Conversion de
+littéral ayant une valeur null ou d'une éventuelle valeur null en type non-nullable. [E:\KEYCE\BACHELOR2\C#\projet\Equa
+tionTriangle\EquationTriangle\EquationTriangle.csproj]
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\MathOperations.cs(20,37): warning CS8602: Déréférencemen
+t d'une éventuelle référence null. [E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\EquationTriangle.csp
+roj]
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\MathOperations.cs(43,34): warning CS8602: Déréférencemen
+t d'une éventuelle référence null. [E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\EquationTriangle.csp
+roj]
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\Program.cs(28,28): warning CS8600: Conversion de littéra
+l ayant une valeur null ou d'une éventuelle valeur null en type non-nullable. [E:\KEYCE\BACHELOR2\C#\projet\EquationTri
+angle\EquationTriangle\EquationTriangle.csproj]
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\Program.cs(51,30): warning CS8602: Déréférencement d'une
+ éventuelle référence null. [E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\EquationTriangle.csproj]
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\MathOperations.cs(138,28): warning CS8600: Conversion de
+ littéral ayant une valeur null ou d'une éventuelle valeur null en type non-nullable. [E:\KEYCE\BACHELOR2\C#\projet\Equ
+ationTriangle\EquationTriangle\EquationTriangle.csproj]
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\MathOperations.cs(139,30): warning CS8602: Déréférenceme
+nt d'une éventuelle référence null. [E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\EquationTriangle.cs
+proj]
+  EquationTriangle -> E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\bin\Debug\net8.0\EquationTriangle.
+  dll
+
+La génération a réussi.
+
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\MathOperations.cs(19,28): warning CS8600: Conversion de
+littéral ayant une valeur null ou d'une éventuelle valeur null en type non-nullable. [E:\KEYCE\BACHELOR2\C#\projet\Equa
+tionTriangle\EquationTriangle\EquationTriangle.csproj]
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\MathOperations.cs(20,37): warning CS8602: Déréférencemen
+t d'une éventuelle référence null. [E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\EquationTriangle.csp
+roj]
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\MathOperations.cs(43,34): warning CS8602: Déréférencemen
+t d'une éventuelle référence null. [E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\EquationTriangle.csp
+roj]
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\Program.cs(28,28): warning CS8600: Conversion de littéra
+l ayant une valeur null ou d'une éventuelle valeur null en type non-nullable. [E:\KEYCE\BACHELOR2\C#\projet\EquationTri
+angle\EquationTriangle\EquationTriangle.csproj]
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\Program.cs(51,30): warning CS8602: Déréférencement d'une
+ éventuelle référence null. [E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\EquationTriangle.csproj]
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\MathOperations.cs(138,28): warning CS8600: Conversion de
+ littéral ayant une valeur null ou d'une éventuelle valeur null en type non-nullable. [E:\KEYCE\BACHELOR2\C#\projet\Equ
+ationTriangle\EquationTriangle\EquationTriangle.csproj]
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\MathOperations.cs(139,30): warning CS8602: Déréférenceme
+nt d'une éventuelle référence null. [E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle\EquationTriangle.cs
+proj]
+    7 Avertissement(s)
+    0 Erreur(s)
+
+Temps écoulé 00:00:19.94
+
+Des mises à jour de la charge de travail sont disponibles. Exécutez `dotnet workload list` pour plus d’informations.
+
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle>
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle>
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle>
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle>
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle>
+E:\KEYCE\BACHELOR2\C#\projet\EquationTriangle\EquationTriangle>dotnet run
+****************************************
+*           OUTIL MATHEMATIQUE         *
+*               DE B2A                  *
+****************************************
+
+Choisissez une option :
+1 - Résoudre une équation du 2ème degré
+0 - Calculer l'aire d'un triangle
+Votre choix :

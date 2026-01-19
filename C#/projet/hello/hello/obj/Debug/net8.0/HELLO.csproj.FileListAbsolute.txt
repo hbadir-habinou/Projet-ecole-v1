@@ -1,0 +1,14 @@
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\bin\Debug\net8.0\HELLO.exe
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\bin\Debug\net8.0\HELLO.deps.json
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\bin\Debug\net8.0\HELLO.runtimeconfig.json
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\bin\Debug\net8.0\HELLO.dll
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\bin\Debug\net8.0\HELLO.pdb
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\obj\Debug\net8.0\HELLO.GeneratedMSBuildEditorConfig.editorconfig
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\obj\Debug\net8.0\HELLO.AssemblyInfoInputs.cache
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\obj\Debug\net8.0\HELLO.AssemblyInfo.cs
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\obj\Debug\net8.0\HELLO.csproj.CoreCompileInputs.cache
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\obj\Debug\net8.0\HELLO.dll
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\obj\Debug\net8.0\refint\HELLO.dll
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\obj\Debug\net8.0\HELLO.pdb
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\obj\Debug\net8.0\HELLO.genruntimeconfig.cache
+E:\KEYCE\BACHELOR2\C#\projet\HELLO\HELLO\obj\Debug\net8.0\ref\HELLO.dll

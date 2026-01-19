@@ -1,0 +1,92 @@
+1f5c app_context::start_logger  476 ---- 2024/12/12 07:25:44.409 -------------------------------------------------
+1f5c app_context::start_logger  479 Host process is 'cmd.exe' (pid 8028)
+1f5c app_context::start_logger  483 DLL path is 'E:\KEYCE\BACHELOR2\PHP\cmder_mini\vendor\clink'
+1f5c app_context::start_logger  498 Windows version 10.0.22621 (x64)
+1f5c app_context::start_logger  500 Clink version 1.6.14.93b83f (x64)
+1f5c hook_setter::hook_setter  159 >>> Started hook transaction.
+1f5c hook_setter::attach_iat   316 Attempting to hook SetEnvironmentVariableW in IAT for module 00007FF6AE6B0000.
+1f5c pe_info::iterate_imports  195 Found import in 'api-ms-win-core-processenvironment-l1-1-0.dll'
+1f5c find_iat                  124 Found import at 00007FF6AE6E6E98 (value is 00007FFE882A9270).
+1f5c hook_setter::attach_iat   316 Attempting to hook SetEnvironmentStringsW in IAT for module 00007FF6AE6B0000.
+1f5c pe_info::iterate_imports  195 Found import in 'api-ms-win-core-processenvironment-l1-1-0.dll'
+1f5c find_iat                  124 Found import at 00007FF6AE6E6EA8 (value is 00007FFE88399030).
+1f5c hook_setter::attach_iat   316 Attempting to hook WriteConsoleW in IAT for module 00007FF6AE6B0000.
+1f5c pe_info::iterate_imports  195 Found import in 'api-ms-win-core-console-l1-1-0.dll'
+1f5c find_iat                  124 Found import at 00007FF6AE6E6AF0 (value is 00007FFE88272E40).
+1f5c hook_setter::attach_iat   316 Attempting to hook GetEnvironmentVariableW in IAT for module 00007FF6AE6B0000.
+1f5c pe_info::iterate_imports  195 Found import in 'api-ms-win-core-processenvironment-l1-1-0.dll'
+1f5c find_iat                  124 Found import at 00007FF6AE6E6E68 (value is 00007FFE8825B6E0).
+1f5c hook_setter::commit       207 <<< Hook transaction committed.
+1f5c hook_setter::hook_setter  159 >>> Started hook transaction.
+1f5c hook_setter::detach_iat   359 Attempting to unhook 00007FFE42925200 from GetEnvironmentVariableW in IAT for module 00007FF6AE6B0000.
+1f5c pe_info::iterate_imports  195 Found import in 'api-ms-win-core-processenvironment-l1-1-0.dll'
+1f5c find_iat                  124 Found import at 00007FF6AE6E6E68 (value is 00007FFE42925200).
+1f5c hook_setter::commit       207 <<< Hook transaction committed.
+1f5c hook_setter::hook_setter  159 >>> Started hook transaction.
+1f5c hook_setter::attach_iat   316 Attempting to hook ReadConsoleW in IAT for module 00007FF6AE6B0000.
+1f5c pe_info::iterate_imports  195 Found import in 'api-ms-win-core-console-l1-1-0.dll'
+1f5c find_iat                  124 Found import at 00007FF6AE6E6AE8 (value is 00007FFE882DE6D0).
+1f5c hook_setter::commit       207 <<< Hook transaction committed.
+1f5c hook_setter::hook_setter  159 >>> Started hook transaction.
+1f5c hook_setter::attach_iat   316 Attempting to hook SetConsoleTitleW in IAT for module 00007FF6AE6B0000.
+1f5c pe_info::iterate_imports  195 Found import in 'api-ms-win-core-console-l2-2-0.dll'
+1f5c find_iat                  124 Found import at 00007FF6AE6E6B48 (value is 00007FFE882DF160).
+1f5c hook_setter::commit       207 <<< Hook transaction committed.
+1f5c win_screen_buffer::begin  366 Using native terminal support (auto mode found 'ConEmuHk64.dll').
+1f5c reset_handle              144 resetting mismatched stdin handle
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c host_lua::load_scripts    192 Loaded 2 Lua scripts in 66 ms
+1f5c @~clink~/app/update.lua   370 Clink updater: too soon to check for updates (1733984680 vs 1733984745).
+1f5c history_db::initialise   1321 master bank ctag: |CTAG_1733984665_2226437_7704_0
+1f5c history_db::compact      1599 History:  3 active, 0 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  3 active, 0 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  3 active, 0 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  3 active, 0 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted
+1f5c reset_handle              144 resetting mismatched stdout handle
+1f5c reset_handle              144 resetting mismatched stderr handle
+1f5c history_db::compact      1599 History:  2 active, 1 deleted

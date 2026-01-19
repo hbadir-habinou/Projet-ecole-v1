@@ -1,0 +1,14 @@
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\bin\Debug\net8.0\EquationTriangle.exe
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\bin\Debug\net8.0\EquationTriangle.deps.json
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\bin\Debug\net8.0\EquationTriangle.runtimeconfig.json
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\bin\Debug\net8.0\EquationTriangle.dll
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\bin\Debug\net8.0\EquationTriangle.pdb
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\obj\Debug\net8.0\EquationTriangle.GeneratedMSBuildEditorConfig.editorconfig
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\obj\Debug\net8.0\EquationTriangle.AssemblyInfoInputs.cache
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\obj\Debug\net8.0\EquationTriangle.AssemblyInfo.cs
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\obj\Debug\net8.0\EquationTriangle.csproj.CoreCompileInputs.cache
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\obj\Debug\net8.0\EquationTriangle.dll
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\obj\Debug\net8.0\refint\EquationTriangle.dll
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\obj\Debug\net8.0\EquationTriangle.pdb
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\obj\Debug\net8.0\EquationTriangle.genruntimeconfig.cache
+E:\KEYCE\BACHELOR2\C#\projet\V2\EquationTriangle\EquationTriangle\obj\Debug\net8.0\ref\EquationTriangle.dll

@@ -1,0 +1,23 @@
+package com.Management.Client.service;
+
+import com.Management.Client.entity.Commande;
+import com.Management.Client.repository.ListeCustomerCommandeRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+
+@Service
+public class ListeCustomerCommandeService {
+
+    @Autowired
+    private ListeCustomerCommandeRepository commandeRepository;
+
+    public List<Commande> getAllCommandes() {
+        return commandeRepository.findAll();
+    }
+
+    public void annulerCommande(Long id) {
+        commandeRepository.deleteById(id);
+    }
+}

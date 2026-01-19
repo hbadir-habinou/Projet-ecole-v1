@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compression de Fichiers</title>
+  <!-- Lien vers Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .navbar {
+      background-color: #007bff;
+    }
+    .navbar a {
+      color: white;
+    }
+    .btn-custom {
+      width: 200px;
+      height: 120px;
+      font-size: 18px;
+      border-radius: 10px;
+      margin: 10px;
+      transition: all 0.3s ease;
+    }
+    .btn-custom i {
+      font-size: 40px;
+      transition: all 0.5s ease;
+    }
+    .container {
+      margin-top: 50px;
+    }
+    @keyframes iconWave {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-10deg); }
+      75% { transform: rotate(10deg); }
+    }
+    @keyframes iconPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+    @keyframes iconRotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .custom-tooltip {
+      z-index: 1000;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">CompressionTools</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html"><i class="fas fa-home"></i> Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="guide.html"><i class="fas fa-book"></i> Guide</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="description.html"><i class="fas fa-info-circle"></i> Description</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Contenu Principal -->
+  <div class="container text-center">
+    <h2>Bienvenue sur l'outil de compression</h2>
+    <p class="lead">Choisissez une action à réaliser :</p>
+    
+    <!-- Boutons d'action -->
+    <div class="d-flex justify-content-center flex-wrap">
+      <a href="compression_fichier.html" class="btn btn-primary btn-custom">
+       <i class="fas fa-file-archive"></i><br>
+        Compresser un fichier
+      </a>
+      <a href="multiple_files.php" class="btn btn-success btn-custom">
+        <i class="fas fa-folder-open"></i><br>
+        Compresser plusieurs fichiers
+      </a>
+      <a href="compression_dossier.html" class="btn btn-warning btn-custom">
+        <i class="fas fa-folder"></i><br>
+        Compresser un dossier
+      </a>
+      <a href="decompression.html" class="btn btn-danger btn-custom">
+        <i class="fas fa-file-import"></i><br>
+        Décompresser
+      </a>
+    </div>
+  </div>
+  <!-- Lien vers Bootstrap JS et Popper.js -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Fonction d'animation des icônes
+      function animateIcons() {
+        const icons = document.querySelectorAll('.btn-custom i');
+        const animationTypes = [
+          { 
+            name: 'wave', 
+            animation: 'iconWave 0.5s ease-in-out',
+            color: '#17a2b8'
+          },
+          { 
+            name: 'pulse', 
+            animation: 'iconPulse 0.5s ease-in-out',
+            color: '#28a745'
+          },
+          { 
+            name: 'rotate', 
+            animation: 'iconRotate 1s linear',
+            color: '#ffc107'
+          }
+        ];
+
+        icons.forEach((icon, index) => {
+          const originalColor = icon.style.color || 'inherit';
+          
+          // Animation au survol
+          icon.addEventListener('mouseenter', () => {
+            const selectedAnimation = animationTypes[index % animationTypes.length];
+            icon.style.animation = selectedAnimation.animation;
+            icon.style.color = selectedAnimation.color;
+            icon.style.transform = 'scale(1.2)';
+          });
+
+          // Remise à zéro lors du départ de la souris
+          icon.addEventListener('mouseleave', () => {
+            icon.style.animation = 'none';
+            icon.style.color = originalColor;
+            icon.style.transform = 'scale(1)';
+          });
+
+          // Animation aléatoire au chargement
+          const randomAnimation = animationTypes[Math.floor(Math.random() * animationTypes.length)];
+          icon.style.animation = `${randomAnimation.name} 2s ease-in-out infinite`;
+        });
+      }
+
+      // Autres fonctionnalités précédentes (chargement, tooltips, etc.)
+      const buttons = document.querySelectorAll('.btn-custom');
+      
+      buttons.forEach(button => {
+        button.addEventListener('mouseenter', () => {
+          button.style.transform = 'scale(1.05)';
+          button.style.boxShadow = '0 4px 6px rgba(0,0,0,0.1)';
+        });
+
+        button.addEventListener('mouseleave', () => {
+          button.style.transform = 'scale(1)';
+          button.style.boxShadow = 'none';
+        });
+      });
+
+      // Animation de chargement de page
+      const container = document.querySelector('.container');
+      container.style.opacity = '0';
+      
+      setTimeout(() => {
+        container.style.opacity = '1';
+        animateIcons(); // Lancer les animations d'icônes après le chargement
+      }, 200);
+
+      // Tooltip personnalisé (code précédent conservé)
+      buttons.forEach(button => {
+        const tooltip = document.createElement('div');
+        tooltip.classList.add('custom-tooltip');
+        tooltip.style.display = 'none';
+        tooltip.style.position = 'absolute';
+        tooltip.style.backgroundColor = 'rgba(0,0,0,0.7)';
+        tooltip.style.color = 'white';
+        tooltip.style.padding = '5px 10px';
+        tooltip.style.borderRadius = '5px';
+        
+        switch(button.textContent.trim()) {
+          case 'Compresser un fichier':
+            tooltip.textContent = 'Compressez un seul fichier rapidement';
+            break;
+          case 'Compresser plusieurs fichiers':
+            tooltip.textContent = 'Sélectionnez et compressez plusieurs fichiers';
+            break;
+          case 'Compresser un dossier':
+            tooltip.textContent = 'Compressez un dossier entier en un seul clic';
+            break;
+          case 'Décompresser':
+            tooltip.textContent = 'Extrayez des fichiers compressés';
+            break;
+        }
+        
+        document.body.appendChild(tooltip);
+        
+        button.addEventListener('mousemove', (e) => {
+          tooltip.style.display = 'block';
+          tooltip.style.left = `${e.pageX + 10}px`;
+          tooltip.style.top = `${e.pageY + 10}px`;
+        });
+        
+        button.addEventListener('mouseleave', () => {
+          tooltip.style.display = 'none';
+        });
+      });
+
+      // Interaction dynamique avec le titre
+      const title = document.querySelector('h2');
+      const originalText = title.textContent;
+      
+      title.addEventListener('mouseenter', () => {
+        title.textContent = '🗜️ Prêt à compresser ? 🗜️';
+        title.style.color = '#007bff';
+      });
+      
+      title.addEventListener('mouseleave', () => {
+        title.textContent = originalText;
+        title.style.color = 'inherit';
+      });
+    });
+  </script>
+</body>
+</html>

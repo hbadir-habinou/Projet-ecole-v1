@@ -1,0 +1,32 @@
+package com.Management.Client.controller;
+
+import com.Management.Client.entity.Commande;
+import com.Management.Client.service.CommandeService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+
+import java.util.List;
+
+@Controller
+public class ListeCustomerCommandeController {
+
+    @Autowired
+    private CommandeService commandeService;
+
+    @GetMapping("/commandes")
+    public String listCommandes(Model model) {
+        List<Commande> commandes = commandeService.getAllCommandes();
+        model.addAttribute("commandes", commandes);
+        return "liste_commandes";
+    }
+
+    @PostMapping("/annuler_commande/{id}")
+    public String annulerCommande(@PathVariable Long id) {
+        commandeService.annulerCommande(id);
+        return "redirect:/commandes";
+    }
+}

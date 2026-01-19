@@ -1,0 +1,53 @@
+bonjour, j'aurais besoin de ton aide, nous devons écrire un programme en c# capable de resoudre une équation su 2nd dégré qui est sous la forme aX²+bX+C=0, le programme doit demander les valeurs de a,b et c. le programme doit etre robuste et aussi le programme doit renvoyer des solutions qu'importe la valeur de delta, genre on est das l'ensemle des nombres complexes et aussi j'aimerais que tu écrives un truc du genre RESOLUTION DES EQUATIONS DU 2ND DEGRE
+**************
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.WriteLine("RESOLUTION DES EQUATIONS DU 2ND DEGRE");
+        
+        // Demande des coefficients a, b, et c
+        Console.Write("Entrez la valeur de a : ");
+        double a = Convert.ToDouble(Console.ReadLine());
+        
+        Console.Write("Entrez la valeur de b : ");
+        double b = Convert.ToDouble(Console.ReadLine());
+        
+        Console.Write("Entrez la valeur de c : ");
+        double c = Convert.ToDouble(Console.ReadLine());
+
+        // Vérification si a est différent de 0 (sinon ce n'est pas une équation du second degré)
+        if (a == 0)
+        {
+            Console.WriteLine("a ne peut pas être égal à 0. Ce n'est pas une équation du second degré.");
+            return;
+        }
+
+        // Calcul du discriminant (delta)
+        double delta = b * b - 4 * a * c;
+        Console.WriteLine($"\nLe discriminant (delta) est : {delta}");
+
+        // Cas où delta est positif
+        if (delta > 0)
+        {
+            double x1 = (-b + Math.Sqrt(delta)) / (2 * a);
+            double x2 = (-b - Math.Sqrt(delta)) / (2 * a);
+            Console.WriteLine($"Les solutions réelles sont : x1 = {x1} et x2 = {x2}");
+        }
+        // Cas où delta est égal à 0
+        else if (delta == 0)
+        {
+            double x = -b / (2 * a);
+            Console.WriteLine($"Il y a une solution réelle double : x = {x}");
+        }
+        // Cas où delta est négatif (solutions complexes)
+        else
+        {
+            double realPart = -b / (2 * a);
+            double imaginaryPart = Math.Sqrt(-delta) / (2 * a);
+            Console.WriteLine($"Les solutions complexes sont : x1 = {realPart} + {imaginaryPart}i et x2 = {realPart} - {imaginaryPart}i");
+        }
+    }
+}

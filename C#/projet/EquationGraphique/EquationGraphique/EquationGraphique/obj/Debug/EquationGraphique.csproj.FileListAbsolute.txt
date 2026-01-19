@@ -1,0 +1,16 @@
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\bin\Debug\EquationGraphique.exe.config
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\bin\Debug\EquationGraphique.exe
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\bin\Debug\EquationGraphique.pdb
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.csproj.AssemblyReference.cache
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.Form1.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.GenerationForm.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.Properties.Resources.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.ResolutionForm.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.csproj.GenerateResource.cache
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.csproj.CoreCompileInputs.cache
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.exe
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.pdb
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.res.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.Resource1.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.Resource2.resources
+E:\KEYCE\BACHELOR2\C#\projet\EquationGraphique\EquationGraphique\EquationGraphique\obj\Debug\EquationGraphique.Resource3.resources

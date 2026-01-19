@@ -1,0 +1,41 @@
+package com.keyce.bank;
+
+public class Compte {
+	
+	private String numeroCompte;
+	private String proprietaire;
+	private long solde;
+	private String typedecompte; //compte courat ou d epargne
+	public String getNumeroCompte() {
+		return numeroCompte;         }
+	public String setProprietaire(String proprietaire) {
+		return proprietaire;
+	}
+	public long getSolde(long solde) {
+		return solde;
+	}
+	public void setTypeDeCompte(String typeDeCompte ) {
+		this.typedecompte=typeDeCompte;
+	}
+    public Compte() {
+    	solde=0;
+    	proprietaire="";
+    	typedecompte="courant";
+    }
+    public Compte(String proprietaire) {
+    	this.proprietaire=proprietaire;
+    	
+    }
+    public Compte(String proprietaire, long solde) {
+    	this.proprietaire=proprietaire;
+    	this.solde=solde;
+    }
+    public void consulter() {
+    	System.err.println (">>>>>>>ETAT DU COMPTE BANCAIRE<<<<<<<");
+    	System.out.println ("Propriétaire: "+proprietaire);
+    	System.out.println ("Type De Compte :"+typedecompte);
+    	System.out.println ("-------------------------------");
+    	System.err.println ("Solde :"+solde);
+    	
+    }
+}

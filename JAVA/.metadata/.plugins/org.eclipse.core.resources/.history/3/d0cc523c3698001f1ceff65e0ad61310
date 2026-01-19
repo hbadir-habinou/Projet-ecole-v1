@@ -1,0 +1,55 @@
+package com.keyce.bank;
+
+public class Compte {
+	
+	private String numeroCompte;
+	private String proprietaire;
+	private long solde;
+	private String typedecompte; //compte courat ou d epargne
+	public String getNumeroCompte() {
+		return numeroCompte;         }
+	public void setNumeroCompte(String numeroCompte) {
+		this.numeroCompte=numeroCompte;         }
+	public String setProprietaire(String proprietaire) {
+		return proprietaire;
+	}
+	public long getSolde(long solde) {
+		return solde;
+	}
+	public void setTypeDeCompte(String typeDeCompte ) {
+		this.typedecompte=typeDeCompte;
+	}
+    public Compte() {
+    	solde=0;
+    	proprietaire="";
+    	typedecompte="courant";
+    }
+    public Compte(String proprietaire) {
+    	this.proprietaire=proprietaire;
+    	
+    }
+    public Compte(String proprietaire, long solde) {
+    	this.proprietaire=proprietaire;
+    	this.solde=solde;
+    	typedecompte="COURANT";
+    	System.out.println("COMPTE "+this.proprietaire+ " crée");//
+    }
+    public void consulter() {
+    	System.out.println (">>>>>>>ETAT DU COMPTE BANCAIRE<<<<<<<");
+    	System.out.println ("Propriétaire: "+proprietaire);
+    	System.out.println ("Type De Compte :"+typedecompte);
+    	System.err.print (" Solde :" +solde);
+    	System.out.println ("-------------------------------");
+    	
+    	
+    	
+    }
+    public void debiter(long montant) {
+         solde=solde-montant;	
+         System.err.println("Compte de M"+proprietaire+"debite de"+montant);
+         System.err.println("Nouveau solde "+solde);
+    }
+  public void crediter(long montant) {
+	  solde=solde+montant;	
+    }
+}

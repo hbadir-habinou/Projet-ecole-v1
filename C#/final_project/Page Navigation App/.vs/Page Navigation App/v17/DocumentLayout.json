@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Raman\\AppData\\Local\\Temp\\.vsdbgsrc\\289960d74eab1ad4756d0052f9fc3c03d1d06f75ea0a80eea44b8ac83ec7238d\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\styles\\page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\styles\\page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\view\\transactions.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\view\\transactions.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\view\\shipments.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\view\\shipments.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\view\\settings.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\view\\settings.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\view\\products.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\view\\products.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\view\\orders.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\view\\orders.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\view\\home.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\view\\home.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\view\\customers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\view\\customers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\styles\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\styles\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\viewmodel\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\viewmodel\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\viewmodel\\navigationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\viewmodel\\navigationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\styles\\image.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\styles\\image.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\model\\pagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\model\\pagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\utilities\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\utilities\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\utilities\\btn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\utilities\\btn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\view\\home.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\view\\home.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\viewmodel\\settingvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\viewmodel\\settingvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\viewmodel\\transactionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\viewmodel\\transactionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|e:\\keyce\\bachelor2\\c#\\final_project\\page navigation app\\page navigation app\\viewmodel\\shipmentvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{582286F1-6054-4031-89AD-B1E4C5D625E8}|Page Navigation App\\Page Navigation App.csproj|solutionrelative:page navigation app\\viewmodel\\shipmentvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Page Navigation App\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Page Navigation App\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAnwBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T09:18:16.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\Raman\\AppData\\Local\\Temp\\.vsdbgsrc\\289960d74eab1ad4756d0052f9fc3c03d1d06f75ea0a80eea44b8ac83ec7238d\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\Raman\\AppData\\Local\\Temp\\.vsdbgsrc\\289960d74eab1ad4756d0052f9fc3c03d1d06f75ea0a80eea44b8ac83ec7238d\\XamlReader.cs",
+              "ViewState": "AgIAAMMBAAAAAAAAAAAnwNkBAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:48:38.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Customers.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Customers.xaml",
+              "RelativeDocumentMoniker": "Page Navigation App\\View\\Customers.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Customers.xaml",
+              "RelativeToolTip": "Page Navigation App\\View\\Customers.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:45:26.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Shipments.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Shipments.xaml",
+              "RelativeDocumentMoniker": "Page Navigation App\\View\\Shipments.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Shipments.xaml",
+              "RelativeToolTip": "Page Navigation App\\View\\Shipments.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:45:26.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Products.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Products.xaml",
+              "RelativeDocumentMoniker": "Page Navigation App\\View\\Products.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Products.xaml",
+              "RelativeToolTip": "Page Navigation App\\View\\Products.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:45:26.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\App.xaml",
+              "RelativeDocumentMoniker": "Page Navigation App\\App.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\App.xaml",
+              "RelativeToolTip": "Page Navigation App\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:45:26.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Page.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\Styles\\Page.xaml",
+              "RelativeDocumentMoniker": "Page Navigation App\\Styles\\Page.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\Styles\\Page.xaml",
+              "RelativeToolTip": "Page Navigation App\\Styles\\Page.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:45:26.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Image.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\Styles\\Image.xaml",
+              "RelativeDocumentMoniker": "Page Navigation App\\Styles\\Image.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\Styles\\Image.xaml",
+              "RelativeToolTip": "Page Navigation App\\Styles\\Image.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:45:26.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Page Navigation App\\MainWindow.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\MainWindow.xaml",
+              "RelativeToolTip": "Page Navigation App\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:45:26.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Button.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\Styles\\Button.xaml",
+              "RelativeDocumentMoniker": "Page Navigation App\\Styles\\Button.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\Styles\\Button.xaml",
+              "RelativeToolTip": "Page Navigation App\\Styles\\Button.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:45:26.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\Utilities\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Page Navigation App\\Utilities\\RelayCommand.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\Utilities\\RelayCommand.cs",
+              "RelativeToolTip": "Page Navigation App\\Utilities\\RelayCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:45:26.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TransactionVM.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\ViewModel\\TransactionVM.cs",
+              "RelativeDocumentMoniker": "Page Navigation App\\ViewModel\\TransactionVM.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\ViewModel\\TransactionVM.cs",
+              "RelativeToolTip": "Page Navigation App\\ViewModel\\TransactionVM.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:45:26.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PageModel.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\Model\\PageModel.cs",
+              "RelativeDocumentMoniker": "Page Navigation App\\Model\\PageModel.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\Model\\PageModel.cs",
+              "RelativeToolTip": "Page Navigation App\\Model\\PageModel.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAASwAwAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:45:26.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Home.xaml.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Home.xaml.cs",
+              "RelativeDocumentMoniker": "Page Navigation App\\View\\Home.xaml.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Home.xaml.cs",
+              "RelativeToolTip": "Page Navigation App\\View\\Home.xaml.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:45:26.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Home.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Home.xaml",
+              "RelativeDocumentMoniker": "Page Navigation App\\View\\Home.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Home.xaml",
+              "RelativeToolTip": "Page Navigation App\\View\\Home.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:45:26.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Transactions.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Transactions.xaml",
+              "RelativeDocumentMoniker": "Page Navigation App\\View\\Transactions.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Transactions.xaml",
+              "RelativeToolTip": "Page Navigation App\\View\\Transactions.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:45:26.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Settings.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Settings.xaml",
+              "RelativeDocumentMoniker": "Page Navigation App\\View\\Settings.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Settings.xaml",
+              "RelativeToolTip": "Page Navigation App\\View\\Settings.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:45:26.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Orders.xaml",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Orders.xaml",
+              "RelativeDocumentMoniker": "Page Navigation App\\View\\Orders.xaml",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\View\\Orders.xaml",
+              "RelativeToolTip": "Page Navigation App\\View\\Orders.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-08T19:45:26.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NavigationVM.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\ViewModel\\NavigationVM.cs",
+              "RelativeDocumentMoniker": "Page Navigation App\\ViewModel\\NavigationVM.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\ViewModel\\NavigationVM.cs",
+              "RelativeToolTip": "Page Navigation App\\ViewModel\\NavigationVM.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAqwCIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:45:27.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeVM.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\ViewModel\\HomeVM.cs",
+              "RelativeDocumentMoniker": "Page Navigation App\\ViewModel\\HomeVM.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\ViewModel\\HomeVM.cs",
+              "RelativeToolTip": "Page Navigation App\\ViewModel\\HomeVM.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:45:27.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SettingVM.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\ViewModel\\SettingVM.cs",
+              "RelativeDocumentMoniker": "Page Navigation App\\ViewModel\\SettingVM.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\ViewModel\\SettingVM.cs",
+              "RelativeToolTip": "Page Navigation App\\ViewModel\\SettingVM.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:45:27.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Btn.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\Utilities\\Btn.cs",
+              "RelativeDocumentMoniker": "Page Navigation App\\Utilities\\Btn.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\Utilities\\Btn.cs",
+              "RelativeToolTip": "Page Navigation App\\Utilities\\Btn.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:45:27.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ShipmentVM.cs",
+              "DocumentMoniker": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\ViewModel\\ShipmentVM.cs",
+              "RelativeDocumentMoniker": "Page Navigation App\\ViewModel\\ShipmentVM.cs",
+              "ToolTip": "E:\\KEYCE\\BACHELOR2\\C#\\final_project\\Page Navigation App\\Page Navigation App\\ViewModel\\ShipmentVM.cs",
+              "RelativeToolTip": "Page Navigation App\\ViewModel\\ShipmentVM.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:45:27.017Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
